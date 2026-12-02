@@ -1,9 +1,9 @@
 
 # Section 6 – Applications, Evaluation, and Limitations
 
-**Author:** TBD
+**Author:** 陳妤恩
 
-**Student ID:** TBD
+**Student ID:** 1120365
 
 ---
 
