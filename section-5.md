@@ -1,9 +1,9 @@
 
 # Section 5 – Generative AI for Multimedia
 
-**Author:** TBD
+**Author:** 陳妍安
 
-**Student ID:** TBD
+**Student ID:** 1130412
 
 ---
 
