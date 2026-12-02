@@ -1,9 +1,9 @@
 
 # Section 3 – Image Segmentation and Visual Understanding
 
-**Author:** TBD
+**Author:** 王睿帆
 
-**Student ID:** TBD
+**Student ID:** 1123715
 
 ---
 
