@@ -107,4 +107,8 @@ Speech and Sound Recognition Task Comparison
 
 ---
 
-[Back to Homepage](README.md)
+---
+
+[← Previous: Section 3](section-3.md) |
+[Back to Homepage](README.md) |
+[Next: Section 5 →](section-5.md)
