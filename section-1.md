@@ -73,4 +73,7 @@
 
 ---
 
-[Back to Homepage](README.md)
+---
+
+[← Back to Homepage](README.md) |
+[Next: Section 2 →](section-2.md)
