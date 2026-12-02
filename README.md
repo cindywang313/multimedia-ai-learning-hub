@@ -38,7 +38,7 @@ Our learning hub introduces fundamental AI concepts, representative technologies
 |---|---|---|---|
 | 1 | 1130420 | 王宇妡 | Fundamentals of Multimedia AI |
 | 2 | 1130425 | 邱宥臻 | Image Classification and Object Detection |
-| 3 | TBD | TBD | Image Segmentation and Visual Understanding |
+| 3 | 1123715 | 王睿帆 | Image Segmentation and Visual Understanding |
 | 4 | 1130439 | 林侑禛 | Speech and Audio Intelligence |
 | 5 | 1130412 | 陳妍安 | Generative AI for Multimedia |
 | 6 | TBD | TBD | Applications, Evaluation, and Limitations |
