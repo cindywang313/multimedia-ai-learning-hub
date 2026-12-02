@@ -107,4 +107,8 @@ Image Segmentation Method Comparison
 
 ---
 
-[Back to Homepage](README.md)
+---
+
+[← Previous: Section 2](section-2.md) |
+[Back to Homepage](README.md) |
+[Next: Section 4 →](section-4.md)
