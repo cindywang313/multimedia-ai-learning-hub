@@ -2,7 +2,7 @@
 
 **EEB322 – Introduction to Multimedia Communications**
 
-**Final Group Project | Group 16**
+**Final Group Project – Group 16**
 
 **Yuan Ze University**
 
