@@ -11,7 +11,7 @@
 
 | Member | Student ID | Name | Assigned Section |
 |---|---|---|---|
-| 1 | TBD | TBD | Fundamentals of Multimedia AI |
+| 1 | 1130420 | 王宇妡 | Fundamentals of Multimedia AI |
 | 2 | TBD | TBD | Image Classification and Object Detection |
 | 3 | TBD | TBD | Image Segmentation and Visual Understanding |
 | 4 | TBD | TBD | Speech and Audio Intelligence |
