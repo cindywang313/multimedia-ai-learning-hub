@@ -1,7 +1,7 @@
 # Section 2 – Image Classification and Object Detection
-**Author:** TBD
+**Author:** 邱宥臻
 
-**Student ID:** TBD
+**Student ID:** 1130425
 
 ---
 
