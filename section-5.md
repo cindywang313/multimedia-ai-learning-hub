@@ -107,4 +107,8 @@ Generation and Recognition Task Comparison
 
 ---
 
-[Back to Homepage](README.md)
+---
+
+[← Previous: Section 4](section-4.md) |
+[Back to Homepage](README.md) |
+[Next: Section 6 →](section-6.md)
