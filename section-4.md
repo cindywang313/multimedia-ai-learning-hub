@@ -1,9 +1,9 @@
 
 # Section 4 – Speech and Audio Intelligence
 
-**Author:** TBD
+**Author:** 林侑禛
 
-**Student ID:** TBD
+**Student ID:** 1130439
 
 ---
 
