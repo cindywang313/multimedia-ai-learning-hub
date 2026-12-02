@@ -71,8 +71,7 @@
 
 ---
 
-[Back to Homepage](README.md)
+[← Previous: Section 1](section-1.md) |
+[Back to Homepage](README.md) |
+[Next: Section 3 →](section-3.md)
 
-
-
-這八個項目對應老師的哪些要求？
