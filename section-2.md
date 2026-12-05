@@ -61,23 +61,29 @@ Source: References [1], [2], [3], and [4].
 
 
 
+
 ## 4. Real-World Applications
 
 ### Application 1 – Plant Disease Identification
 
 Image classification can help identify plant diseases from leaf images.
 
-A study in 2016 used 54,306 leaf images to train CNN models. The models learned to identify plant species and diseases.
+A study in 2016 used 54,306 leaf images to train CNN models to identify plant species and diseases. [5]
 
-This technology may help farmers identify plant diseases more easily. [5]
+![Plant Disease Classification](plant-disease.webp)
+
+*Figure 2. Examples of healthy and diseased plant leaves.*
+
+Source: [Mohanty et al. (2016), Figure 1](https://doi.org/10.3389/fpls.2016.01419), CC BY.
 
 ### Application 2 – Traffic Monitoring
 
 Object detection can identify cars, buses, and pedestrians in traffic camera videos.
 
-YOLO uses bounding boxes to show the locations of objects.
+YOLO uses bounding boxes to show the locations of objects. By combining object detection with object tracking, the system can count vehicles and help monitor traffic. [6]
 
-By combining object detection with object tracking, the system can count vehicles and help monitor traffic. [6]
+[View YOLO Traffic Monitoring Demonstration](https://www.ultralytics.com/blog/automating-traffic-incident-management-with-ultralytics-yolo26)
+
 
 
 ## 5. Curated Learning Resources
