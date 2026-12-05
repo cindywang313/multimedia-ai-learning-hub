@@ -169,9 +169,14 @@ From the YOLO paper [2], I learned that object detection can predict bounding bo
 This project helped me understand how AI can be used in real-world applications, such as plant disease identification and traffic monitoring.
 
 
+
 ## 8. AI and Source Use
 
-(To be completed)
+ChatGPT was used to help explain technical concepts, organize the content, find learning resources, draft English text, and suggest the diagram layout.
+
+The technical illustration was prepared using Goodnotes with AI assistance.
+
+Academic papers and official documentation are used as technical references. AI-generated content is not used as an authoritative source.
 
 ---
 
