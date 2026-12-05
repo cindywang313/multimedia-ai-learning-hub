@@ -27,9 +27,21 @@ Image classification answers "What is in the image?"
 
 Object detection answers "What objects are in the image, and where are they?"
 
+
 ## 2. Technical Illustration
 
-(To be completed)
+![Image Classification vs Object Detection](ICvsOD.jpg)
+
+*Figure 1. Comparison of image classification and object detection.*
+
+Both methods extract features from an input image.
+
+Image classification predicts the image category, while object detection identifies objects and their locations using bounding boxes.
+
+The confidence scores are illustrative examples, not actual model results.
+
+Source: Illustration prepared using Goodnotes with AI assistance, based on References [1], [2], [3], and [4].
+
 
 ## 3. Technical Comparison
 
