@@ -43,9 +43,22 @@ The confidence scores are illustrative examples, not actual model results.
 Source: Illustration prepared using Goodnotes with AI assistance, based on References [1], [2], [3], and [4].
 
 
+
 ## 3. Technical Comparison
 
-(To be completed)
+| Feature | Image Classification | Object Detection |
+|---|---|---|
+| Purpose | Identify image categories | Identify and locate objects |
+| Output | Class labels and scores | Class labels, scores and bounding boxes |
+| Object location | No | Yes |
+| Training labels | Image-level labels | Object labels and bounding boxes |
+| Representative models | ResNet, ViT | YOLO |
+| Application | Flower recognition | Traffic monitoring |
+
+Image classification is useful when we only need to know the image category. Object detection is useful when we also need to know the locations of objects.
+
+Source: References [1], [2], [3], and [4].
+
 
 ## 4. Real-World Applications
 
