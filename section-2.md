@@ -60,15 +60,25 @@ Image classification is useful when we only need to know the image category. Obj
 Source: References [1], [2], [3], and [4].
 
 
+
 ## 4. Real-World Applications
 
-### Application 1
+### Application 1 – Plant Disease Identification
 
-(To be completed)
+Image classification can help identify plant diseases from leaf images.
 
-### Application 2
+A study in 2016 used 54,306 leaf images to train CNN models. The models learned to identify plant species and diseases.
 
-(To be completed)
+This technology may help farmers identify plant diseases more easily. [5]
+
+### Application 2 – Traffic Monitoring
+
+Object detection can identify cars, buses, and pedestrians in traffic camera videos.
+
+YOLO uses bounding boxes to show the locations of objects.
+
+By combining object detection with object tracking, the system can count vehicles and help monitor traffic. [6]
+
 
 ## 5. Curated Learning Resources
 
