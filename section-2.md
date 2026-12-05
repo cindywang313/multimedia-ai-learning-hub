@@ -144,12 +144,16 @@ YOLO uses bounding boxes to show the locations of objects. By combining object d
 - Learning Value: Explains how object detection and tracking can be used to count objects in videos.
 
 
+
 ## 6. Related Learning Modules
 
-- [Fundamentals of Multimedia AI](section-1.md)
-- [Image Segmentation and Visual Understanding](section-3.md)
+### [Section 1 – Fundamentals of Multimedia AI](section-1.md)
 
-(Explain the conceptual relationships.)
+Image classification and object detection use machine learning and deep learning. Section 1 explains the basic concepts of AI, model training, and datasets.
+
+### [Section 3 – Image Segmentation and Visual Understanding](section-3.md)
+
+Object detection uses bounding boxes to locate objects. Image segmentation provides more detailed information by identifying pixels that belong to objects or classes.
 
 ## 7. Learning Reflection
 
