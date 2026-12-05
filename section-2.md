@@ -7,21 +7,25 @@
 
 ## 1. Introduction and Technical Explanation
 
-Image Classification
+### Image Classification
 
-Image classification is a technology that uses AI to identify the category of an image. For example, it can determine whether an image shows a cat, a dog, or a car.
+Image classification uses AI to identify the category of an image. For example, it can classify an image as a cat, a dog, or a car. [4]
 
-CNN (Convolutional Neural Network) is a common model used for image classification. It extracts features such as edges, shapes, and textures to recognize images.
+CNN (Convolutional Neural Network) extracts image features such as edges, shapes, and textures. ResNet is a well-known CNN model. [1]
 
-Object Detection
+ViT (Vision Transformer) divides an image into small patches and uses a Transformer to analyze them. [3]
 
-Object detection not only identifies objects in an image but also finds their locations. It uses bounding boxes to show where each object is located.
+### Object Detection
 
-YOLO (You Only Look Once) is a popular object detection model. It can detect multiple objects quickly and is useful for real-time applications.
+Object detection identifies objects and finds their locations in an image. It uses bounding boxes to mark the objects.
 
-Main Difference
+YOLO (You Only Look Once) is an object detection model that can detect multiple objects quickly. [2]
 
-Image classification answers the question “What is in the image?” while object detection answers “What objects are in the image, and where are they?”
+### Main Difference
+
+Image classification answers "What is in the image?"
+
+Object detection answers "What objects are in the image, and where are they?"
 
 ## 2. Technical Illustration
 
