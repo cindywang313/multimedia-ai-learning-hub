@@ -86,32 +86,63 @@ YOLO uses bounding boxes to show the locations of objects. By combining object d
 
 
 
+
 ## 5. Curated Learning Resources
 
-### Resource 1
+### Resource 1 – ResNet
 
-- Title:
-- Author / Organization:
-- Type and Year:
-- DOI / URL:
-- Supported Concept:
-- Learning Value:
+- Title: Deep Residual Learning for Image Recognition
+- Author / Organization: Kaiming He, Xiangyu Zhang, Shaoqing Ren, and Jian Sun
+- Type and Year: Conference Paper, CVPR 2016
+- DOI / URL: [Paper](https://doi.org/10.1109/CVPR.2016.90)
+- Supported Concept: CNN and image classification.
+- Learning Value: Helps readers understand how residual connections support the training of deep neural networks.
 
-### Resource 2
+### Resource 2 – YOLO
 
-(To be completed)
+- Title: You Only Look Once: Unified, Real-Time Object Detection
+- Author / Organization: Joseph Redmon, Santosh Divvala, Ross Girshick, and Ali Farhadi
+- Type and Year: Conference Paper, CVPR 2016
+- DOI / URL: [Paper](https://doi.org/10.1109/CVPR.2016.91)
+- Supported Concept: Object detection and bounding boxes.
+- Learning Value: Explains how YOLO predicts object classes and locations using a single network.
 
-### Resource 3
+### Resource 3 – Vision Transformer
 
-(To be completed)
+- Title: An Image Is Worth 16x16 Words: Transformers for Image Recognition at Scale
+- Author / Organization: Alexey Dosovitskiy et al.
+- Type and Year: Conference Paper, ICLR 2021
+- DOI / URL: [Paper](https://research.google/pubs/an-image-is-worth-16x16-words-transformers-for-image-recognition-at-scale/)
+- Supported Concept: Vision Transformer and image patches.
+- Learning Value: Shows how Transformers can recognize images without using a traditional CNN architecture.
 
-### Resource 4
+### Resource 4 – TensorFlow
 
-(To be completed)
+- Title: Image Classification
+- Author / Organization: TensorFlow
+- Type and Year: Official Tutorial, updated in 2026
+- DOI / URL: [Tutorial](https://www.tensorflow.org/tutorials/images/classification)
+- Supported Concept: Image classification and model training.
+- Learning Value: Provides a simple example of flower image classification.
 
-### Resource 5
+### Resource 5 – Plant Disease Detection
 
-(To be completed)
+- Title: Using Deep Learning for Image-Based Plant Disease Detection
+- Author / Organization: Sharada P. Mohanty, David P. Hughes, and Marcel Salathé
+- Type and Year: Journal Paper, 2016
+- DOI / URL: [Paper](https://doi.org/10.3389/fpls.2016.01419)
+- Supported Concept: Image classification in agriculture.
+- Learning Value: Shows how CNN models can identify plant diseases from leaf images.
+
+### Resource 6 – Ultralytics
+
+- Title: Object Counting using Ultralytics YOLO26
+- Author / Organization: Ultralytics
+- Type and Year: Official Technical Documentation, continuously updated
+- DOI / URL: [Documentation](https://docs.ultralytics.com/guides/object-counting/)
+- Supported Concept: Object detection, tracking, and counting.
+- Learning Value: Explains how object detection and tracking can be used to count objects in videos.
+
 
 ## 6. Related Learning Modules
 
