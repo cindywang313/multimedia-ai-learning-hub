@@ -30,7 +30,7 @@ Object detection answers "What objects are in the image, and where are they?"
 
 ## 2. Technical Illustration
 
-![Image Classification vs Object Detection](ICvsOD.jpg)
+![Image Classification vs Object Detection](classification-detection.jpg)
 
 *Figure 1. Comparison of image classification and object detection.*
 
