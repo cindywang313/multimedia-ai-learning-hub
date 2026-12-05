@@ -155,9 +155,19 @@ Image classification and object detection use machine learning and deep learning
 
 Object detection uses bounding boxes to locate objects. Image segmentation provides more detailed information by identifying pixels that belong to objects or classes.
 
+
 ## 7. Learning Reflection
 
-(To be completed)
+Through this project, I learned the differences between image classification and object detection. Image classification identifies the category of an image, while object detection also finds the locations of objects.
+
+I also learned about different AI models, such as ResNet, ViT, and YOLO. Drawing the technical illustration in Goodnotes helped me understand the differences between their outputs.
+
+One limitation is that AI models may make incorrect predictions when the input images are very different from the training images.
+
+From the YOLO paper [2], I learned that object detection can predict bounding boxes and class probabilities using a single neural network.
+
+This project helped me understand how AI can be used in real-world applications, such as plant disease identification and traffic monitoring.
+
 
 ## 8. AI and Source Use
 
