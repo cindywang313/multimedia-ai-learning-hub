@@ -17,7 +17,35 @@ This resource library provides an organized collection of academic papers, techn
 
 ## 2. Image Classification and Object Detection
 
-(To be completed)
+1. **Deep Residual Learning for Image Recognition (ResNet)**
+   - He, K., Zhang, X., Ren, S., & Sun, J. (2016).
+   - IEEE Conference on Computer Vision and Pattern Recognition (CVPR).
+   - https://doi.org/10.1109/CVPR.2016.90
+
+2. **You Only Look Once: Unified, Real-Time Object Detection (YOLO)**
+   - Redmon, J., Divvala, S., Girshick, R., & Farhadi, A. (2016).
+   - IEEE Conference on Computer Vision and Pattern Recognition (CVPR).
+   - https://doi.org/10.1109/CVPR.2016.91
+
+3. **An Image Is Worth 16x16 Words: Transformers for Image Recognition at Scale (ViT)**
+   - Dosovitskiy, A., et al. (2021).
+   - International Conference on Learning Representations (ICLR).
+   - https://arxiv.org/abs/2010.11929
+
+4. **Image Classification**
+   - TensorFlow.
+   - Official Technical Tutorial.
+   - https://www.tensorflow.org/tutorials/images/classification
+
+5. **Using Deep Learning for Image-Based Plant Disease Detection**
+   - Mohanty, S. P., Hughes, D. P., & Salathé, M. (2016).
+   - Frontiers in Plant Science.
+   - https://doi.org/10.3389/fpls.2016.01419
+
+6. **Object Counting using Ultralytics YOLO**
+   - Ultralytics.
+   - Official Technical Documentation.
+   - https://docs.ultralytics.com/guides/object-counting/
 
 ## 3. Image Segmentation and Visual Understanding
 
@@ -32,9 +60,6 @@ This resource library provides an organized collection of academic papers, techn
 (To be completed)
 
 ## 6. Applications, Evaluation, and Limitations
-
-(To be completed)
-
 ---
 
 ## Resource Selection Criteria
