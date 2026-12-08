@@ -29,7 +29,7 @@ Pretrained models make segmentation usable without training from the beginning. 
 
 ### Segmentation Output Diagram
 
-Preview unavailable
+image.jpg
 
 Figure 1. The same street scene shown as (a) object detection, (b) semantic segmentation, and (c) instance segmentation.
 
