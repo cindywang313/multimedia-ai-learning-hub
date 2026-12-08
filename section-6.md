@@ -60,6 +60,7 @@ flowchart TD
 
     A --> B --> C --> D --> E --> F
     F -.-> B
+
 ```
 ## 3. Technical Comparison
 
