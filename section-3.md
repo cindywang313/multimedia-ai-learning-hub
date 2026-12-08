@@ -150,7 +150,7 @@ This project helped me understand how segmentation supports real-world applicati
 
 ## 8. AI and Source Use
 
-(To be completed)
+ChatGPT was used to assist with page organization, technical explanations, resource identification, and English writing. All references, DOIs, URLs, and technical information were verified against original research papers and official documentation. Figure 1 was independently created by the author using Goodnotes. AI-generated content was used solely as a supporting tool and was not treated as an authoritative academic source.
 
 ---
 
