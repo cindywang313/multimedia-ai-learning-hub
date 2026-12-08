@@ -27,26 +27,45 @@ Pretrained models make segmentation usable without training from the beginning. 
 
 ## 2. Technical Illustration
 
-Segmentation Output Diagram
+### Segmentation Output Diagram
 
-(To be completed)
+Preview unavailable
+
+Figure 1. The same street scene shown as (a) object detection, (b) semantic segmentation, and (c) instance segmentation.
+
+In (a), each box includes background pixels. In (b), both touching cars share one color because they have the same class. In (c), the cars use two shades of one color: both are labeled car, but each is a separate instance. The zoomed grid shows that each pixel stores a class label.
+
+This is a student-created conceptual illustration, not actual model output.
+
+Source: Illustration drawn by the author using Goodnotes, based on References [1], [2], and [3].
 
 ## 3. Technical Comparison
 
-Image Segmentation Method Comparison
+### Image Segmentation Method Comparison
 
-(To be completed)
+| Feature | Semantic Segmentation | Instance Segmentation | Panoptic Segmentation |
+|---|---|---|---|
+| Main question | Which class does each pixel belong to? | Which object does each pixel belong to? | Which class and which object does every pixel belong to? |
+| Output | One class label per pixel | One mask and class label per detected object | One class label per pixel, plus an instance ID for "things" |
+| Separates touching objects of the same class? | No | Yes | Yes (for "things") |
+| Labels background "stuff" (road, sky)? | Yes | No (countable objects only) | Yes |
+| Representative method | FCN [1] | Mask R-CNN [2] | Task and baselines defined in [3] |
+| Typical metric | Mean IoU (mIoU) [1] | Mask AP [2] | Panoptic Quality (PQ) [3] |
+
+*Table 1. Compiled from References [1]–[4].*
+
+Note: SAM [4] is not a fourth type of segmentation task. It is a promptable model that outputs class-agnostic masks: it outlines a region without naming its class.
+
 
 ## 4. Real-World Applications
 
-### Application 1
+### Application 1 – Urban Scene Understanding (Cityscapes)
 
-(To be completed with citation)
+Driving research needs to know where the road ends and where each pedestrian is. The Cityscapes dataset provides street scenes from 50 cities, with 5,000 finely and 20,000 coarsely annotated images [5]. It is a widely used benchmark for semantic and instance segmentation, not a deployed self-driving system.
 
-### Application 2
+### Application 2 – Background Blur and Replacement in Google Meet
 
-(To be completed with citation)
-
+Video calls show masks being used to edit media. Google Meet separates the person from the background in each frame and uses the mask to blur or replace the background. Because this runs in the web browser with MediaPipe and WebAssembly, the model must be light enough for real-time video [6].
 ## 5. Curated Learning Resources
 
 ### Resource 1 – FCN
@@ -119,11 +138,15 @@ Background pixels often dominate an image, so overlap-based metrics such as IoU,
 
 ## 7. Learning Reflection
 
-- Key Learning Points:
-- Limitation or Misconception:
-- Verified Technical Claim:
+Through this project, I learned the differences between semantic segmentation and instance segmentation. Semantic segmentation assigns a class label to every pixel, while instance segmentation also separates individual objects of the same class.
 
-(To be completed in approximately 100–150 words.)
+I also learned about key segmentation models, including FCN, Mask R-CNN, and SAM. Drawing the illustration in Goodnotes helped me see how two touching cars merge in semantic segmentation but stay separate in instance segmentation.
+
+One common misconception is that SAM knows what object it segments; in fact, it outputs class-agnostic masks without class names [4].
+
+From the Mask R-CNN paper [2], I verified that it adds a parallel mask branch to Faster R-CNN and uses RoIAlign to avoid coordinate rounding and keep masks pixel-aligned.
+
+This project helped me understand how segmentation supports real-world applications, such as urban scene benchmarks and real-time background replacement in Google Meet.
 
 ## 8. AI and Source Use
 
