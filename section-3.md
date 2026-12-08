@@ -13,6 +13,7 @@
 - Semantic Segmentation
 - Instance Segmentation
 - Pixel-Level Prediction
+  A segmentation model predicts a label for every pixel, so an H×W image produces an H×W label map instead of one class label or a list of boxes. Fully Convolutional Networks (FCN) converted classification networks such as AlexNet, VGG, and GoogLeNet into fully convolutional networks, using upsampling and a skip architecture to combine coarse semantic information with fine spatial detail [1].
 - Pretrained Segmentation Models
 
 (To be completed)
