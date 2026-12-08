@@ -9,109 +9,239 @@
 
 ## 1. Introduction and Technical Explanation
 
-- Accuracy and Task-Specific Evaluation Metrics
-- Robustness
-- AI Bias
-- Privacy
-- Copyright
-- Real-World Deployments
-- AI Failure Cases
+- Accuracy and Task-Specific Evaluation Metrics:
+  AI performance must be evaluated using appropriate metrics based on the specific task. Accuracy measures the proportion of correct predictions among all predictions, while Precision, Recall, and F1-score provide additional information about classification performance. For object detection and image segmentation, IoU and mAP are commonly used to evaluate localization and prediction quality. Speech recognition systems use Word Error Rate (WER) to measure transcription errors. Therefore, a single metric cannot fully represent the performance of every multimedia AI system.
+  (https://scikit-learn.org/stable/modules/model_evaluation.html?)
+  
+- Robustness:
+  Robustness refers to the ability of an AI system to maintain reliable performance under different conditions. Multimedia AI systems may encounter changes in lighting, image quality, background noise, accents, or unexpected input data. These environmental changes can affect the accuracy of image recognition, object detection, and speech recognition. To improve robustness, AI systems should be tested under various conditions rather than only using ideal testing environments. Continuous monitoring and additional testing can help identify performance problems after deployment.
+  (https://www.nist.gov/itl/ai-risk-management-framework?)
+  
+- AI Bias:
+  AI bias occurs when an AI system produces unfair or unequal results for different groups of people. One possible cause is an unbalanced or unrepresentative training dataset, which may cause the model to perform better for some groups than others. For example, facial recognition systems may show different error rates across demographic groups. Bias can affect image recognition, speech recognition, and other AI applications. To reduce bias, developers should use diverse datasets, evaluate model performance across different groups, and regularly review potential unfair outcomes.
+  (https://doi.org/10.6028/NIST.SP.1270?utm_source=chatgpt.com)
+  (https://pages.nist.gov/frvt/html/frvt_demographics.html?)
+  
+- Privacy:
+  Privacy is an important concern when AI systems collect, process, and store personal information. Multimedia AI applications may use facial images, voice recordings, videos, and other sensitive data for training or prediction. If personal information is collected or processed without appropriate protection, it may lead to data leakage, unauthorized access, or misuse. Developers should apply data protection measures, limit unnecessary data collection, and obtain appropriate consent when required. Privacy protection should be considered throughout the development and deployment of AI systems.
+  (https://ico.org.uk/media/for-organizations/documents/4022261/how-to-use-ai-and-personal-data.pdf?)
+  (https://www.nist.gov/itl/ai-risk-management-framework?)
+  
+- Copyright:
+  Copyright is an important legal issue in multimedia AI, especially in generative AI applications. AI models may be trained using images, videos, music, and written materials that are protected by copyright. This raises questions about whether copyrighted materials can be used for AI training and who owns the copyright of AI-generated content. The legal treatment of AI-generated works and training data may vary across countries and jurisdictions. Developers and users should consider licensing requirements, copyright permissions, and intellectual property risks when using AI-generated or training materials.
+  (https://www.wipo.int/publications/en/details.jsp?id=4713&plang=EN&)
+  (https://copyright.gov/AI/?)
+  
+- Real-World Deployments:
+  Real-world deployment refers to the use of AI systems in practical environments rather than only in research or testing environments. Multimedia AI is widely applied in areas such as autonomous driving, medical imaging, facial recognition, voice assistants, and automatic speech transcription. Before deployment, AI systems should be tested to evaluate their accuracy, reliability, safety, and potential risks. After deployment, continuous monitoring is also necessary because real-world conditions may change and unexpected problems may occur. Successful deployment requires not only good model performance but also appropriate data protection, human oversight, and risk management.
+  (https://www.nist.gov/itl/ai-risk-management-framework?)
+  (https://www.nist.gov/publications/challenges-monitoring-deployed-ai-systems-center-ai-standards-and-innovation?)
+  
+- AI Failure Cases:
+  AI failure cases refer to situations in which an AI system produces incorrect, unreliable, or unexpected results. For example, image recognition systems may misclassify objects when images contain unusual lighting, visual noise, or adversarial modifications. Speech recognition systems may also produce incorrect transcripts when recordings contain background noise or unfamiliar accents. These failures may result from limitations in training data, model design, or unexpected input conditions. To reduce failures, AI systems should undergo extensive testing, robustness evaluation, and continuous monitoring, with human intervention when necessary.
+  (https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf?)
+  (https://pages.nist.gov/frvt/html/frvt_demographics.html?)
 
-(To be completed)
 
 ## 2. Technical Illustration
 
-Multimedia AI Evaluation Workflow
+### Multimedia AI Evaluation Workflow
 
-(To be completed)
+The following workflow illustrates the main stages of a multimedia AI system, from input data to evaluation and improvement.
 
+```mermaid
+flowchart TD
+    A["Input Data<br/>Image / Video / Audio"]
+    B["Preprocessing<br/>Resize / Normalize / Noise Reduction"]
+    C["AI Model<br/>Classification / Detection / Recognition / Generation"]
+    D["Model Output<br/>Predictions / Generated Results"]
+    E["Evaluation<br/>Accuracy / IoU / WER / FID"]
+    F["Analysis and Improvement<br/>Robustness / Bias / Limitations"]
+
+    A --> B --> C --> D --> E --> F
+    F -.-> B
+```
 ## 3. Technical Comparison
 
-Task-Specific Evaluation Metrics Comparison
+### Task-Specific Evaluation Metrics Comparison
 
-(To be completed)
+Different AI tasks require different evaluation metrics to measure their performance. The following table compares commonly used evaluation metrics for different AI applications.
+
+| AI Task | Evaluation Metrics | Purpose |
+|---|---|---|
+| Image Classification | Accuracy, Precision, Recall, F1-score | Measure classification performance |
+| Object Detection | IoU, mAP | Measure object localization and detection performance |
+| Image Segmentation | IoU, Dice Score | Measure pixel-level segmentation accuracy |
+| Speech Recognition | WER, CER | Measure transcription errors |
+| Audio Classification | Accuracy, F1-score | Measure sound classification performance |
+| Image Generation | FID, CLIPScore | Evaluate image quality and text-image alignment |
 
 ## 4. Real-World Applications
 
-### Application 1
+### Application 1: Autonomous Driving
 
-(To be completed with citation)
+**Real-world Example: Waymo**
 
-### Application 2
+**AI Technology:**
+- Computer Vision
+- Object Detection
+- Sensor Fusion
+- Machine Learning
 
-(To be completed with citation)
+**Application:**
 
+Waymo uses AI and multiple sensors, including cameras, LiDAR, and radar, to understand the surrounding environment.
+
+Object detection helps identify pedestrians, vehicles, and traffic signs. Sensor fusion combines information from different sensors to support real-time driving decisions.
+
+**Advantages:**
+- Reduces the need for human drivers.
+- Provides real-time environmental perception.
+- Helps improve driving efficiency and road safety.
+
+**Limitations:**
+- Complex road conditions may challenge the perception system.
+- Sensor performance may be affected by environmental conditions.
+- Unusual traffic situations may require more advanced decision-making.
+
+**References:**
+- Waymo Driver: (https://waymo.com/waymo-driver/)
+- Waymo Safety Research: (https://waymo.com/safety/research/)
+### Application 2: Speech Recognition
+
+**Real-world Example: Google Meet**
+
+**AI Technology:**
+- Speech Recognition
+- Natural Language Processing (NLP)
+- Automatic Speech-to-Text
+
+**Application:**
+
+Google Meet uses speech recognition technology to convert spoken language into text in real time.
+
+This feature provides live captions during online meetings and helps users understand conversations more easily.
+
+**Advantages:**
+- Helps people with hearing difficulties follow conversations.
+- Makes online meetings easier to understand.
+- Supports multiple languages.
+
+**Limitations:**
+- Background noise may affect recognition accuracy.
+- Different accents and speaking speeds may cause transcription errors.
+- Technical terms and unclear pronunciation may be difficult to recognize correctly.
+
+**Evaluation Metrics:**
+- Word Error Rate (WER)
+- Character Error Rate (CER)
+
+**References:**
+- Google Meet Live Captions:
+  (https://support.google.com/meet/answer/15077804)
+- Google Meet Accessibility:
+  (https://support.google.com/meet/answer/16175468)
 ## 5. Curated Learning Resources
 
-### Resource 1
+### Resource 1— Classification Evaluation
 
-- Title:
-- Author / Organization:
-- Type and Year:
-- DOI / URL:
-- Supported Concept:
-- Learning Value:
+- Title:Model Evaluation: Quantifying the Quality of Predictions
+- Author / Organization:Scikit-learn Developers
+- Type and Year:Official Documentation, continuously updated
+- DOI / URL:https://scikit-learn.org/stable/modules/model_evaluation.html?utm_source
+- Supported Concept:Accuracy, Precision, Recall, F1-score
+- Learning Value:Explains how to evaluate classification models using different metrics.
 
-### Resource 2
+### Resource 2— Object Detection Evaluation
 
-- Title:
-- Author / Organization:
-- Type and Year:
-- DOI / URL:
-- Supported Concept:
-- Learning Value:
+- Title:Microsoft COCO Dataset
+- Author / Organization:Microsoft and COCO Contributors
+- Type and Year:Dataset and Evaluation Benchmark, 2014 onward
+- DOI / URL:https://cocodataset.org/?utm_source
+- Supported Concept:Object Detection, IoU, mAP
+- Learning Value:Provides a widely used benchmark for understanding object detection performance.
 
-### Resource 3
+### Resource 3— Speech Recognition Evaluation
 
-- Title:
-- Author / Organization:
-- Type and Year:
-- DOI / URL:
-- Supported Concept:
-- Learning Value:
+- Title:Automatic Speech Recognition Evaluation
+- Author / Organization:Hugging Face
+- Type and Year:Online Learning Course, continuously updated
+- DOI / URL:https://huggingface.co/learn/audio-course/chapter5/evaluation?utm_source
+- Supported Concept:Speech Recognition, WER
+- Learning Value:Explains how speech recognition systems are evaluated using error rates.
 
-### Resource 4
+### Resource 4— AI Robustness and Risk
 
-- Title:
-- Author / Organization:
-- Type and Year:
-- DOI / URL:
-- Supported Concept:
-- Learning Value:
+- Title:— AI Robustness and Risk
+- Author / Organization:National Institute of Standards and Technology (NIST)
+- Type and Year:Technical Framework, 2023
+- DOI / URL:https://doi.org/10.6028/NIST.AI.100-1?utm_source
+- Supported Concept:Robustness, Trustworthiness, AI Risks
+- Learning Value:Provides a framework for identifying, assessing, and managing AI risks.
 
-### Resource 5
+### Resource 5— AI Copyright
 
-- Title:
-- Author / Organization:
-- Type and Year:
-- DOI / URL:
-- Supported Concept:
-- Learning Value:
+- Title:Generative AI and Intellectual Property
+- Author / Organization:World Intellectual Property Organization (WIPO)
+- Type and Year:Official Online Resource
+- DOI / URL:https://www.wipo.int/about-ip/en/frontier_technologies/ai/?utm_source
+- Supported Concept:Copyright, Generative AI, Intellectual Property
+- Learning Value:Introduces intellectual property issues related to artificial intelligence.
 
 ## 6. Related Learning Modules
 
-- [Image Classification and Object Detection](section-2.md)
-- [Image Segmentation and Visual Understanding](section-3.md)
-- [Speech and Audio Intelligence](section-4.md)
-- [Generative AI for Multimedia](section-5.md)
+### Related Learning Modules
 
-(Explain the conceptual relationships.)
+**1. Image Classification and Object Detection**
+
+These tasks require evaluation metrics such as
+Accuracy, Precision, Recall, IoU, and mAP to
+measure prediction performance.
+
+**2. Image Segmentation and Visual Understanding**
+
+Segmentation models use IoU and Dice Score
+to evaluate pixel-level prediction accuracy.
+
+**3. Speech and Audio Intelligence**
+
+Speech recognition uses WER and CER to measure
+transcription errors, while audio classification
+uses Accuracy and F1-score.
+
+**4. Generative AI for Multimedia**
+
+Generative models can be evaluated using FID
+and CLIPScore to analyze image quality and
+text-image alignment.
+
+All these modules require evaluation to
+understand model performance, limitations,
+and reliability.
 
 ## 7. Learning Reflection
 
 - Key Learning Points:
+
+I learned that different multimedia AI tasks require different evaluation metrics. For example, classification uses Accuracy and F1-score, object detection uses mAP and IoU, and speech recognition uses WER.
+
 - Limitation or Misconception:
+
+I previously thought that higher accuracy always meant a better AI model. However, accuracy alone may not reflect model performance, especially when datasets are imbalanced. AI systems can also be affected by bias, privacy risks, and environmental conditions.
+
 - Verified Technical Claim:
 
-(To be completed in approximately 100–150 words.)
+According to the NIST AI Risk Management Framework (2023), trustworthy AI requires consideration of validity, reliability, safety, security, and fairness throughout the AI lifecycle.
+
 
 ## 8. AI and Source Use
 
-(To be completed)
+AI tools, including ChatGPT, were used to assist with understanding technical concepts, organizing research materials, and improving English writing.
 
----
+Technical information was referenced from official documentation, research publications, and recognized organizations such as Scikit-learn, COCO, Hugging Face, and NIST.
 
----
+The information was reviewed and cross-checked against the original sources before being included in this section.
 
+All diagrams and comparison tables created for this section were prepared for educational purposes.
 [← Previous: Section 5](section-5.md) |
 [Back to Homepage](README.md)
