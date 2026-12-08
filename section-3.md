@@ -43,12 +43,12 @@ Image Segmentation Method Comparison
 
 ### Resource 1
 
-- Title:
-- Author / Organization:
-- Type and Year:
-- DOI / URL:
-- Supported Concept:
-- Learning Value:
+- Title: Fully Convolutional Networks for Semantic Segmentation
+- Author / Organization: Jonathan Long, Evan Shelhamer, and Trevor Darrell (UC Berkeley)
+- Type and Year: Conference Paper, CVPR 2015
+- DOI / URL: https://doi.org/10.1109/CVPR.2015.7298965
+- Supported Concept: Semantic segmentation and pixel-level prediction.
+- Learning Value: Shows how classification networks can be turned into networks that output a label for every pixel.
 
 ### Resource 2
 
