@@ -53,7 +53,31 @@ This resource library provides an organized collection of academic papers, techn
 
 ## 4. Speech and Audio Intelligence
 
-(To be completed)
+1. **Robust Speech Recognition via Large-Scale Weak Supervision (Whisper)**
+   - Radford, A., Kim, J. W., Xu, T., Brockman, G., McLeavey, C., & Sutskever, I. (2023).
+   - International Conference on Machine Learning (ICML).
+   - https://proceedings.mlr.press/v202/radford23a.html
+
+2. **Sound Classification with YAMNet**
+   - TensorFlow.
+   - Official Technical Tutorial.
+   - https://www.tensorflow.org/hub/tutorials/yamnet
+
+3. **Speaker Verification with ECAPA-TDNN Embeddings on VoxCeleb**
+   - SpeechBrain.
+   - Official Pretrained Model Documentation.
+   - https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb
+
+4. **Frequency and Time-Frequency Analysis**
+   - librosa.
+   - Official Technical Documentation.
+   - https://librosa.org/doc/main/auto_tutorials/01-intro/02-frequency.html
+
+5. **Transfer Learning with YAMNet for Environmental Sound Classification**
+   - TensorFlow.
+   - Official Technical Tutorial.
+   - https://www.tensorflow.org/tutorials/audio/transfer_learning_audio
+
 
 ## 5. Generative AI for Multimedia
 
