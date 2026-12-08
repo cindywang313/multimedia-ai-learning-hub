@@ -9,19 +9,19 @@
 
 ## 1. Introduction and Technical Explanation
 
-## From Boxes to Pixel Masks
+# From Boxes to Pixel Masks
 
 Object detection locates objects with bounding boxes. A box is only approximate: it includes background pixels, and boxes of overlapping objects overlap too. Image segmentation asks a finer question: which pixels belong to what? Its output, a pixel mask, lets a system both understand a scene and edit selected regions of an image or video.
 
-## Pixel-Level Prediction
+# Pixel-Level Prediction
 
 A segmentation model predicts a label for every pixel, so an H×W image produces an H×W label map instead of one class label or a list of boxes. Fully Convolutional Networks (FCN) converted classification networks such as AlexNet, VGG, and GoogLeNet into fully convolutional networks, using upsampling and a skip architecture to combine coarse semantic information with fine spatial detail [1].
 
-## Semantic, Instance, and Panoptic Segmentation
+# Semantic, Instance, and Panoptic Segmentation
 
 Semantic segmentation assigns a class such as road or car to each pixel, so two touching cars merge into one "car" region. Instance segmentation also separates individual objects (car 1, car 2); Mask R-CNN does this by adding a mask branch to an object detector [2]. Panoptic segmentation combines both: every pixel gets one class label, and countable "things" such as cars also get an instance ID, while "stuff" such as road and sky is labeled by class only [3].
 
-## Pretrained Segmentation Models
+# Pretrained Segmentation Models
 
 Pretrained models make segmentation usable without training from the beginning. The Segment Anything Model (SAM) is promptable: a clicked point or a drawn box returns a mask. It was trained on over 1 billion masks from 11 million images, but its masks carry no class names [4]. TensorFlow's tutorial shows a pretrained encoder reused for pixel-wise segmentation [7].
 
