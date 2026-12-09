@@ -113,7 +113,7 @@ YouTube uses speech recognition technology to generate captions from video audio
 
 ## 5. Curated Learning Resources
 
-### Resource 1 [R1] – Machine Learning Fundamentals
+### Resource 1 – Machine Learning Fundamentals
 
 - **Title:** What is Machine Learning?
 - **Author / Organization:** Google for Developers
@@ -122,7 +122,7 @@ YouTube uses speech recognition technology to generate captions from video audio
 - **Supported Concept:** Machine learning fundamentals and data-driven approaches.
 - **Learning Value:** Provides an accessible introduction to machine learning and its applications.
 
-### Resource 2 [R2] – Deep Learning
+### Resource 2 – Deep Learning
 
 - **Title:** Deep Learning
 - **Authors:** Yann LeCun, Yoshua Bengio, and Geoffrey Hinton
@@ -132,7 +132,7 @@ YouTube uses speech recognition technology to generate captions from video audio
 - **Supported Concept:** Multilayer neural networks and hierarchical representation learning.
 - **Learning Value:** Explains how deep learning models learn representations at different levels of abstraction.
 
-### Resource 3 [R3] – ImageNet Dataset
+### Resource 3 – ImageNet Dataset
 
 - **Title:** ImageNet: A Large-Scale Hierarchical Image Database
 - **Authors:** Jia Deng, Wei Dong, Richard Socher, Li-Jia Li, Kai Li, and Li Fei-Fei
@@ -142,7 +142,7 @@ YouTube uses speech recognition technology to generate captions from video audio
 - **Supported Concept:** Large-scale image datasets and computer vision research.
 - **Learning Value:** Demonstrates how organized image data supports recognition and classification research.
 
-### Resource 4 [R4] – Supervised Learning
+### Resource 4 – Supervised Learning
 
 - **Title:** Supervised Learning
 - **Author / Organization:** Google for Developers
@@ -151,7 +151,7 @@ YouTube uses speech recognition technology to generate captions from video audio
 - **Supported Concept:** Labeled data, model training, evaluation, and inference.
 - **Learning Value:** Introduces the complete supervised learning workflow through fundamental concepts and examples.
 
-### Resource 5 [R5] – Pretrained Models
+### Resource 5 – Pretrained Models
 
 - **Title:** Transfer Learning and Fine-tuning
 - **Author / Organization:** TensorFlow
@@ -160,7 +160,7 @@ YouTube uses speech recognition technology to generate captions from video audio
 - **Supported Concept:** Pretrained models, feature extraction, transfer learning, and fine-tuning.
 - **Learning Value:** Demonstrates how previously learned visual features can be reused for a new image classification task.
 
-### Resource 6 [R6] – Intelligent Image Search
+### Resource 6 – Intelligent Image Search
 
 - **Title:** Search by People, Things & Places in Your Photos
 - **Author / Organization:** Google Photos Help
@@ -169,7 +169,7 @@ YouTube uses speech recognition technology to generate captions from video audio
 - **Supported Concept:** Multimedia search and image retrieval.
 - **Learning Value:** Provides a practical example of searching and organizing digital photographs.
 
-### Resource 7 [R7] – Automatic Speech Recognition
+### Resource 7 – Automatic Speech Recognition
 
 - **Title:** Use Automatic Captioning
 - **Author / Organization:** YouTube Help
