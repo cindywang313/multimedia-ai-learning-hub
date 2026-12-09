@@ -12,19 +12,45 @@
 This resource library provides an organized collection of academic papers, technical documents, official model resources, tutorials, and practical applications related to multimedia AI.
 
 
+
 ## 1. Fundamentals of Multimedia AI
 
-| No. | Resource Title | Author / Organization | Year | Type | Link |
-|---|---|---|---|---|---|
-| R1 | What is Machine Learning? | Google for Developers | — | Official Educational Resource | [Website](https://developers.google.com/machine-learning/intro-to-ml/what-is-ml) |
-| R2 | Deep Learning | LeCun, Bengio, and Hinton | 2015 | Nature Journal Article | [DOI](https://doi.org/10.1038/nature14539) |
-| R3 | ImageNet: A Large-Scale Hierarchical Image Database | Deng et al. | 2009 | IEEE CVPR Conference Paper | [DOI](https://doi.org/10.1109/CVPR.2009.5206848) |
-| R4 | Supervised Learning | Google for Developers | — | Official Educational Resource | [Website](https://developers.google.com/machine-learning/intro-to-ml/supervised) |
-| R5 | Transfer Learning and Fine-tuning | TensorFlow | — | Technical Tutorial | [Website](https://www.tensorflow.org/tutorials/images/transfer_learning) |
-| R6 | Search by People, Things & Places in Your Photos | Google Photos Help | — | Application Documentation | [Website](https://support.google.com/photos/answer/15235862) |
-| R7 | Use Automatic Captioning | YouTube Help | — | Application Documentation | [Website](https://support.google.com/youtube/answer/6373554?hl=en) |
+1. **What is Machine Learning?**
+   - Google for Developers.
+   - Official Educational Resource.
+   - https://developers.google.com/machine-learning/intro-to-ml/what-is-ml
 
-[View Section 1 – Fundamentals of Multimedia AI](section-1.md)
+2. **Deep Learning**
+   - LeCun, Y., Bengio, Y., & Hinton, G. (2015).
+   - Nature, 521, 436–444.
+   - https://doi.org/10.1038/nature14539
+
+3. **ImageNet: A Large-Scale Hierarchical Image Database**
+   - Deng, J., Dong, W., Socher, R., Li, L.-J., Li, K., & Fei-Fei, L. (2009).
+   - IEEE Conference on Computer Vision and Pattern Recognition (CVPR).
+   - https://doi.org/10.1109/CVPR.2009.5206848
+
+4. **Supervised Learning**
+   - Google for Developers.
+   - Official Educational Resource.
+   - https://developers.google.com/machine-learning/intro-to-ml/supervised
+
+5. **Transfer Learning and Fine-tuning**
+   - TensorFlow.
+   - Official Technical Tutorial.
+   - https://www.tensorflow.org/tutorials/images/transfer_learning
+
+6. **Search by People, Things & Places in Your Photos**
+   - Google Photos Help.
+   - Official Application Documentation.
+   - https://support.google.com/photos/answer/15235862
+
+7. **Use Automatic Captioning**
+   - YouTube Help.
+   - Official Application Documentation.
+   - https://support.google.com/youtube/answer/6373554?hl=en
+
+
 
 ## 2. Image Classification and Object Detection
 
