@@ -128,7 +128,52 @@ This resource library provides an organized collection of academic papers, techn
 
 ## 6. Applications, Evaluation, and Limitations
 
-(To be completed)
+
+### Resource 1— Classification Evaluation
+
+- Title:Model Evaluation: Quantifying the Quality of Predictions
+- Author / Organization:Scikit-learn Developers
+- Type and Year:Official Documentation, continuously updated
+- DOI / URL:https://scikit-learn.org/stable/modules/model_evaluation.html?utm_source
+- Supported Concept:Accuracy, Precision, Recall, F1-score
+- Learning Value:Explains how to evaluate classification models using different metrics.
+
+### Resource 2— Object Detection Evaluation
+
+- Title:Microsoft COCO Dataset
+- Author / Organization:Microsoft and COCO Contributors
+- Type and Year:Dataset and Evaluation Benchmark, 2014 onward
+- DOI / URL:https://cocodataset.org/?utm_source
+- Supported Concept:Object Detection, IoU, mAP
+- Learning Value:Provides a widely used benchmark for understanding object detection performance.
+
+### Resource 3— Speech Recognition Evaluation
+
+- Title:Automatic Speech Recognition Evaluation
+- Author / Organization:Hugging Face
+- Type and Year:Online Learning Course, continuously updated
+- DOI / URL:https://huggingface.co/learn/audio-course/chapter5/evaluation?utm_source
+- Supported Concept:Speech Recognition, WER
+- Learning Value:Explains how speech recognition systems are evaluated using error rates.
+
+### Resource 4— AI Robustness and Risk
+
+- Title:— AI Robustness and Risk
+- Author / Organization:National Institute of Standards and Technology (NIST)
+- Type and Year:Technical Framework, 2023
+- DOI / URL:https://doi.org/10.6028/NIST.AI.100-1?utm_source
+- Supported Concept:Robustness, Trustworthiness, AI Risks
+- Learning Value:Provides a framework for identifying, assessing, and managing AI risks.
+
+### Resource 5— AI Copyright
+
+- Title:Generative AI and Intellectual Property
+- Author / Organization:World Intellectual Property Organization (WIPO)
+- Type and Year:Official Online Resource
+- DOI / URL:https://www.wipo.int/about-ip/en/frontier_technologies/ai/?utm_source
+- Supported Concept:Copyright, Generative AI, Intellectual Property
+- Learning Value:Introduces intellectual property issues related to artificial intelligence.
+
 
 ---
 
