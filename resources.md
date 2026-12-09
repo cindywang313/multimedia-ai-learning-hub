@@ -129,7 +129,7 @@ This resource library provides an organized collection of academic papers, techn
 ## 6. Applications, Evaluation, and Limitations
 
 
-### Resource 1— Classification Evaluation
+## 1. Classification Evaluation
 
 - Title:Model Evaluation: Quantifying the Quality of Predictions
 - Author / Organization:Scikit-learn Developers
@@ -138,7 +138,7 @@ This resource library provides an organized collection of academic papers, techn
 - Supported Concept:Accuracy, Precision, Recall, F1-score
 - Learning Value:Explains how to evaluate classification models using different metrics.
 
-### Resource 2— Object Detection Evaluation
+## 2. Object Detection Evaluation
 
 - Title:Microsoft COCO Dataset
 - Author / Organization:Microsoft and COCO Contributors
@@ -147,7 +147,7 @@ This resource library provides an organized collection of academic papers, techn
 - Supported Concept:Object Detection, IoU, mAP
 - Learning Value:Provides a widely used benchmark for understanding object detection performance.
 
-### Resource 3— Speech Recognition Evaluation
+## 3. Speech Recognition Evaluation
 
 - Title:Automatic Speech Recognition Evaluation
 - Author / Organization:Hugging Face
@@ -156,7 +156,7 @@ This resource library provides an organized collection of academic papers, techn
 - Supported Concept:Speech Recognition, WER
 - Learning Value:Explains how speech recognition systems are evaluated using error rates.
 
-### Resource 4— AI Robustness and Risk
+## 4. AI Robustness and Risk
 
 - Title:— AI Robustness and Risk
 - Author / Organization:National Institute of Standards and Technology (NIST)
@@ -165,7 +165,7 @@ This resource library provides an organized collection of academic papers, techn
 - Supported Concept:Robustness, Trustworthiness, AI Risks
 - Learning Value:Provides a framework for identifying, assessing, and managing AI risks.
 
-### Resource 5— AI Copyright
+## 5. AI Copyright
 
 - Title:Generative AI and Intellectual Property
 - Author / Organization:World Intellectual Property Organization (WIPO)
