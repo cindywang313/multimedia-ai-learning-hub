@@ -3,7 +3,7 @@
 
 **Artificial Intelligence for Multimedia**
 
-**EEB322 Final Group Project | Group 16**
+**EEB322 Final Group Project – Group 16**
 
 ---
 
@@ -11,7 +11,7 @@
 
 This resource library provides an organized collection of academic papers, technical documents, official model resources, tutorials, and practical applications related to multimedia AI.
 
-
+---
 
 ## 1. Fundamentals of Multimedia AI
 
@@ -50,7 +50,7 @@ This resource library provides an organized collection of academic papers, techn
    - Official Application Documentation.
    - https://support.google.com/youtube/answer/6373554?hl=en
 
-
+---
 
 ## 2. Image Classification and Object Detection
 
@@ -84,9 +84,13 @@ This resource library provides an organized collection of academic papers, techn
    - Official Technical Documentation.
    - https://docs.ultralytics.com/guides/object-counting/
 
+---
+
 ## 3. Image Segmentation and Visual Understanding
 
 (To be completed)
+
+---
 
 ## 4. Speech and Audio Intelligence
 
@@ -115,12 +119,18 @@ This resource library provides an organized collection of academic papers, techn
    - Official Technical Tutorial.
    - https://www.tensorflow.org/tutorials/audio/transfer_learning_audio
 
+---
 
 ## 5. Generative AI for Multimedia
 
 (To be completed)
 
+---
+
 ## 6. Applications, Evaluation, and Limitations
+
+(To be completed)
+
 ---
 
 ## Resource Selection Criteria
@@ -135,4 +145,4 @@ All technical claims and learning resources should be verified before publicatio
 
 ---
 
-[Back to Homepage](README.md)
+[← Back to Homepage](README.md)
