@@ -128,9 +128,6 @@ This resource library provides an organized collection of academic papers, techn
 
 ## 6. Applications, Evaluation, and Limitations
 
-
- ## 6. Applications, Evaluation, and Limitations
-
 1. **Model Evaluation: Quantifying the Quality of Predictions**
    - Scikit-learn Developers.
    - Official Documentation (continuously updated).
