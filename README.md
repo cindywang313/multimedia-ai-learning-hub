@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Project Overview okok
+## 1. Project Overview 
 
 This project explores how artificial intelligence is used to analyze, interpret, and generate multimedia content, including images, audio, and video.
 
