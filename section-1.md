@@ -208,11 +208,10 @@ These concepts provide a foundation for understanding more advanced multimedia t
 
 ## 8. AI and Source Use
 
-ChatGPT was used to assist with report organization, source discovery, initial English drafting, technical explanations, comparison table preparation, and diagram planning.
+ChatGPT was used to assist with report organization, source discovery, initial English grammar correction, technical explanations, comparison table preparation, and diagram planning.
 
 The technical references are academic publications and official documentation rather than AI-generated answers.
 
-Before final submission, the author will review the original references, verify the technical claims, revise the explanations in their own words, and complete the student-created diagram and personal reflection.
 
 ---
 
