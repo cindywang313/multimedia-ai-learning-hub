@@ -125,7 +125,7 @@ YouTube uses speech recognition technology to generate captions from video audio
 ### Resource 2 – Deep Learning
 
 - **Title:** Deep Learning
-- **Authors:** Yann LeCun, Yoshua Bengio, and Geoffrey Hinton
+- **Author / Organization::** Yann LeCun, Yoshua Bengio, and Geoffrey Hinton
 - **Type and Year:** Journal review article, Nature, 2015
 - **Publication:** Nature, Vol. 521, pp. 436–444
 - **DOI / URL:** [10.1038/nature14539](https://doi.org/10.1038/nature14539)
@@ -135,7 +135,7 @@ YouTube uses speech recognition technology to generate captions from video audio
 ### Resource 3 – ImageNet Dataset
 
 - **Title:** ImageNet: A Large-Scale Hierarchical Image Database
-- **Authors:** Jia Deng, Wei Dong, Richard Socher, Li-Jia Li, Kai Li, and Li Fei-Fei
+- **Author / Organization::** Jia Deng, Wei Dong, Richard Socher, Li-Jia Li, Kai Li, and Li Fei-Fei
 - **Type and Year:** IEEE CVPR research conference paper, 2009
 - **Publication:** 2009 IEEE Conference on Computer Vision and Pattern Recognition, pp. 248–255
 - **DOI / URL:** [10.1109/CVPR.2009.5206848](https://doi.org/10.1109/CVPR.2009.5206848)
