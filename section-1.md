@@ -39,38 +39,18 @@ This approach can reduce the need to train an entire model from scratch. [R5]
 
 ---
 
+
 ## 2. Technical Illustration
 
 ### AI Training and Inference Pipeline
 
-```mermaid
-flowchart TD
-    subgraph T["Phase 1: Training"]
-        A["Labeled Multimedia Dataset"] --> B["Data Preprocessing"]
-        B --> C["AI Model"]
-        C --> D["Prediction and Loss Calculation"]
-        D --> E["Parameter Updates"]
-        E --> C
-        C --> F["Trained Model"]
-    end
+![AI Training and Inference Pipeline](ai-training-inference.png)
 
-    F --> G["Model Evaluation"]
-    G --> H["Evaluated Model"]
-
-    subgraph I["Phase 2: Inference"]
-        J["New Multimedia Input"] --> K["Data Preprocessing"]
-        K --> L["Trained AI Model"]
-        L --> M["Prediction or Recognition Result"]
-    end
-
-    H --> L
-```
-
-**Figure 1. Conceptual workflow of supervised multimedia AI.**
+**Figure 1.** Conceptual workflow of supervised multimedia AI.
 
 During training, the model learns by adjusting its parameters. During inference, the trained model processes new multimedia data and produces predictions.
 
-**Source:** Diagram draft assisted by ChatGPT, based on Google Supervised Learning [R4]. Student review and original diagram preparation pending.
+**Source:** Student-created diagram based on Google Supervised Learning [R4], with AI-assisted planning.
 
 ---
 
