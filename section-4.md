@@ -120,7 +120,10 @@ Through this section, I learned that audio AI includes several different tasks. 
 
 ## 8. AI and Source Use
 
-ChatGPT was used to help organize the page, explain concepts, draft English wording, and propose the diagram. Technical claims and model descriptions were checked against the referenced research paper and official documentation. The final wording and diagram should be reviewed and adapted by the student before submission.
+
+## 8. AI and Source Use
+
+ChatGPT was used to help explain technical concepts, organize the content, draft English text, and suggest the diagram layout.
 
 ---
 
