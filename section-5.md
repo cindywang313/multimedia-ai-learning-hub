@@ -45,13 +45,14 @@ The generative AI workflow begins with a user-provided text prompt. The text enc
 - Generation and Recognition Task Comparison
 Generative AI and Recognition AI perform different tasks. Generation creates new multimedia content, while Recognition analyzes existing multimedia data to identify objects or extract information.
 
-Comparison......|	Generation__________________| Recognition
-Purpose_________|	Create new content__________|	Identify existing content
-Input___________| Text or other conditions____|	Images, videos, or audio
-Output__________| New images or videos________| Labels or classification results
-Main Technology_|	Diffusion Models, GANs______|	CNNs, Vision Transformers
-Example ________|	Text-to-Image	Image ________| Classification
-Application ____| Digital Art, Video Creation_|	Face Detection, Object Recognition
+| Comparison | Generation | Recognition |
+|---|---|---|
+| Purpose | Create new content | Identify existing content |
+| Input | Text or other conditions | Images, videos, or audio |
+| Output | New images or videos | Labels or classification results |
+| Main Technology | Diffusion Models, GANs | CNNs, Vision Transformers |
+| Example | Text-to-Image Generation | Image Classification |
+| Application | Digital Art, Video Creation | Face Detection, Object Recognition |
 
 ## 4. Real-World Applications
 
@@ -67,7 +68,7 @@ Imagen Video is a research system developed by Google for generating high-defini
 For example, users can provide a description of a scene, and the model generates a corresponding video sequence. This research demonstrates the potential of generative AI in video production, entertainment, and creative multimedia applications.
 
 
-C:\Users\anna9\Downloads\kling_20261210_VIDEO_The_camera_3958_0.mp4
+(https://kling.ai/app/creations/grid?ac=11&project=959905708987383841&slotId=959905757783916565&materialId=328858670528666)
 
 I uploaded the AI-generated city image and used an image-to-video tool to generate a short video. I entered a motion prompt describing camera movement, flying cars, moving clouds, and city lights. The AI generated motion based on the input image and text description. This demonstrates AI video generation and image-conditioned generation.
 
