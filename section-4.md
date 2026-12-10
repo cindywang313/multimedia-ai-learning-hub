@@ -14,15 +14,15 @@ Audio intelligence uses machine learning to analyze speech and other sounds. Dif
 
 ### Three Audio AI Tasks
 
-**Speech recognition**, also known as automatic speech recognition (ASR), converts spoken audio into text. For example, OpenAI's Whisper can transcribe speech and supports multilingual speech processing [1].
+**Speech recognition**, also known as automatic speech recognition (ASR), converts spoken audio into text. For example, OpenAI's Whisper can transcribe speech and supports multilingual speech processing.
 
-**Sound classification** assigns labels such as *dog barking*, *rain*, or *siren* to audio. Google's pretrained YAMNet model predicts scores for 521 audio-event classes [2].
+**Sound classification** assigns labels such as *dog barking*, *rain*, or *siren* to audio. Google's pretrained YAMNet model predicts scores for 521 audio-event classes.
 
-**Speaker recognition** analyzes speaker-specific voice characteristics. Speaker verification checks whether a recording matches a claimed speaker. SpeechBrain provides a pretrained ECAPA-TDNN system for this task [3].
+**Speaker recognition** analyzes speaker-specific voice characteristics. Speaker verification checks whether a recording matches a claimed speaker. SpeechBrain provides a pretrained ECAPA-TDNN system for this task.
 
 ### Spectrograms and Pretrained Models
 
-A waveform shows how signal amplitude varies over time. A **spectrogram** shows how frequency content changes over time; its horizontal axis represents time, its vertical axis represents frequency, and its color typically represents magnitude or power. Spectrograms can be computed with the short-time Fourier transform (STFT) [4]. Some audio AI systems use spectrogram-based features, while others process waveforms directly. **Pretrained models** allow developers to use previously learned audio representations without training a system from the beginning [2, 5].
+A waveform shows how signal amplitude varies over time. A **spectrogram** shows how frequency content changes over time; its horizontal axis represents time, its vertical axis represents frequency, and its color typically represents magnitude or power. Spectrograms can be computed with the short-time Fourier transform (STFT). Some audio AI systems use spectrogram-based features, while others process waveforms directly. **Pretrained models** allow developers to use previously learned audio representations without training a system from the beginning.
 
 ## 2. Technical Illustration
 
@@ -38,7 +38,7 @@ flowchart TD
     D --> G[Speaker verification: match score]
 ```
 
-*Figure 1. Student-adapted conceptual diagram, prepared with AI assistance based on References [1]–[4]. The processing stages vary by model; spectrogram extraction is not always required.*
+*Figure 1. Student-adapted conceptual diagram, prepared with AI assistance based on References. The processing stages vary by model; spectrogram extraction is not always required.*
 
 ## 3. Technical Comparison
 
@@ -50,17 +50,17 @@ flowchart TD
 | Example | Whisper | YAMNet | SpeechBrain ECAPA-TDNN |
 | Example application | Transcription | Environmental sound monitoring | Voice verification |
 
-*Table 1. Compiled from References [1]–[3].*
+*Table 1. Compiled from References.*
 
 ## 4. Real-World Applications
 
 ### Application 1 – Audio Transcription
 
-A speech recognition system can convert recorded interviews, lectures, and meetings into searchable text. Whisper provides an example of a pretrained ASR model designed to transcribe speech [1]. Transcriptions still require review because recognition errors may occur.
+A speech recognition system can convert recorded interviews, lectures, and meetings into searchable text. Whisper provides an example of a pretrained ASR model designed to transcribe speech. Transcriptions still require review because recognition errors may occur.
 
 ### Application 2 – Environmental Sound Detection
 
-Sound classifiers can identify events such as a siren, a barking dog, or laughter in a recording. TensorFlow demonstrates how pretrained YAMNet predicts audio event classes and how its embeddings can be reused in another classification task [2, 5]. These examples show potential applications, not results from our own experiment.
+Sound classifiers can identify events such as a siren, a barking dog, or laughter in a recording. TensorFlow demonstrates how pretrained YAMNet predicts audio event classes and how its embeddings can be reused in another classification task. These examples show potential applications, not results from our own experiment.
 
 ## 5. Curated Learning Resources
 
@@ -116,16 +116,11 @@ Sound classifiers can identify events such as a siren, a barking dog, or laughte
 
 ## 7. Learning Reflection
 
-Through this section, I learned that audio AI includes several different tasks. Speech recognition converts spoken language into text, sound classification identifies events in the recording, and speaker verification compares voice characteristics. I had previously studied frequency analysis in electrical engineering, so the connection between the short-time Fourier transform and spectrograms was especially useful to me. It helped me understand why a sound signal may be examined in both the time and frequency domains. I also learned that a pretrained model can support a practical application without being trained from the beginning. One possible misunderstanding is that every audio AI model requires a spectrogram; some models accept waveforms directly. TensorFlow's YAMNet documentation confirms that pretrained models can classify many kinds of audio events [2].
-
-## 8. AI and Source Use
-
+Through this section, I learned that audio AI includes several different tasks. Speech recognition converts spoken language into text, sound classification identifies events in the recording, and speaker verification compares voice characteristics. I had previously studied frequency analysis in electrical engineering, so the connection between the short-time Fourier transform and spectrograms was especially useful to me. It helped me understand why a sound signal may be examined in both the time and frequency domains. I also learned that a pretrained model can support a practical application without being trained from the beginning. One possible misunderstanding is that every audio AI model requires a spectrogram; some models accept waveforms directly. TensorFlow's YAMNet documentation confirms that pretrained models can classify many kinds of audio events.
 
 ## 8. AI and Source Use
 
 ChatGPT was used to help explain technical concepts, organize the content, draft English text, and suggest the diagram layout.
-
----
 
 ---
 
