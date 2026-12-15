@@ -3,7 +3,7 @@
 
 **Artificial Intelligence for Multimedia**
 
-**EEB322 Final Group Project | Group 16**
+**EEB322 Final Group Project - Group 16**
 
 ---
 
