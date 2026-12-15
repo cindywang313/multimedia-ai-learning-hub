@@ -3,7 +3,7 @@
 
 **Artificial Intelligence for Multimedia**
 
-**EEB322 Final Group Project - Group 16**
+**EEB322 Final Group Project – Group 16**
 
 ---
 
@@ -11,41 +11,53 @@
 
 | Member | Student ID | Name | Assigned Section |
 |---|---|---|---|
-| 1 | 1130420 | 王宇妡 | Fundamentals of Multimedia AI |
-| 2 | 1130425 | 邱宥臻 | Image Classification and Object Detection |
-| 3 | 1123715 | 王睿帆 | Image Segmentation and Visual Understanding |
-| 4 | 1130439 | 林侑禛 | Speech and Audio Intelligence |
-| 5 | 1130412 | 陳妍安 | Generative AI for Multimedia |
-| 6 | 1120365 | 陳妤恩 | Applications, Evaluation, and Limitations |
+| 1 | 1130420 | 王宇妡 | Section 1 – Fundamentals of Multimedia AI |
+| 2 | 1130425 | 邱宥臻 | Section 2 – Image Classification and Object Detection |
+| 3 | 1123715 | 王睿帆 | Section 3 – Image Segmentation and Visual Understanding |
+| 4 | 1130439 | 林侑禛 | Section 4 – Speech and Audio Intelligence |
+| 5 | 1130412 | 陳妍安 | Section 5 – Generative AI for Multimedia |
+| 6 | 1120365 | 陳妤恩 | Section 6 – Applications, Evaluation, and Limitations |
+
+---
 
 ## 2. Individual Contributions
 
-| Member | Technical Writing | Resource Curation | Diagrams | Comparison Tables | Editing | Peer Review |
-|---|---|---|---|---|---|---|
-| Member 1 | TBD | TBD | TBD | TBD | TBD | TBD |
-| Member 2 | TBD | TBD | TBD | TBD | TBD | TBD |
-| Member 3 | TBD | TBD | TBD | TBD | TBD | TBD |
-| Member 4 | TBD | TBD | TBD | TBD | TBD | TBD |
-| Member 5 | TBD | TBD | TBD | TBD | TBD | TBD |
-| Member 6 | TBD | TBD | TBD | TBD | TBD | TBD |
+Each team member is responsible for completing their assigned learning module, including technical explanations, resource selection, technical illustrations, comparison tables, real-world applications, and learning reflections.
+
+| Member | Technical Writing | Resource Curation | Diagrams | Comparison Tables | Editing |
+|---|---|---|---|---|---|
+| 王宇妡 | Section 1 | Section 1 | Section 1 | Section 1 | Section 1 |
+| 邱宥臻 | Section 2 | Section 2 | Section 2 | Section 2 | Section 2 |
+| 王睿帆 | Section 3 | Section 3 | Section 3 | Section 3 | Section 3 |
+| 林侑禛 | Section 4 | Section 4 | Section 4 | Section 4 | Section 4 |
+| 陳妍安 | Section 5 | Section 5 | Section 5 | Section 5 | Section 5 |
+| 陳妤恩 | Section 6 | Section 6 | Section 6 | Section 6 | Section 6 |
+
+---
 
 ## 3. Shared Group Responsibilities
 
-- Website organization and maintenance
+All team members share responsibility for the following tasks:
+
 - Consistent formatting and terminology
 - Technical accuracy verification
 - Reference and citation checking
 - Internal link verification
 - Peer review and content revision
 - Final presentation preparation
-
-## 4. Website Management
-
-- Repository setup: TBD
-- Homepage organization: TBD
-- Website integration: TBD
-- Final submission: TBD
+- Ensuring the completeness of the learning hub
 
 ---
 
-[Back to Homepage](README.md)
+## 4. Additional Responsibilities
+
+| Task | Responsible Member |
+|---|---|
+| GitHub Website Setup and Organization | 王宇妡 |
+| Project Outline and Task Distribution | 王宇妡 |
+| Resource Library Organization | All Team Members |
+| Final Project Submission | 邱宥臻 |
+
+---
+
+[← Back to Homepage](README.md)
