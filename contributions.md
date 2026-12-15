@@ -26,12 +26,12 @@ Each team member is responsible for completing their assigned learning module, i
 
 | Member | Technical Writing | Resource Curation | Diagrams | Comparison Tables | Editing |
 |---|---|---|---|---|---|
-| 王宇妡 | Section 1 | Section 1 | Section 1 | Section 1 | Section 1 |
-| 邱宥臻 | Section 2 | Section 2 | Section 2 | Section 2 | Section 2 |
-| 王睿帆 | Section 3 | Section 3 | Section 3 | Section 3 | Section 3 |
-| 林侑禛 | Section 4 | Section 4 | Section 4 | Section 4 | Section 4 |
-| 陳妍安 | Section 5 | Section 5 | Section 5 | Section 5 | Section 5 |
-| 陳妤恩 | Section 6 | Section 6 | Section 6 | Section 6 | Section 6 |
+| 王宇妡 (1130420) | Section 1 | Section 1 | Section 1 | Section 1 | Section 1 |
+| 邱宥臻 (1130425) | Section 2 | Section 2 | Section 2 | Section 2 | Section 2 |
+| 王睿帆 (1123715) | Section 3 | Section 3 | Section 3 | Section 3 | Section 3 |
+| 林侑禛 (1130439) | Section 4 | Section 4 | Section 4 | Section 4 | Section 4 |
+| 陳妍安 (1130412) | Section 5 | Section 5 | Section 5 | Section 5 | Section 5 |
+| 陳妤恩 (1120365) | Section 6 | Section 6 | Section 6 | Section 6 | Section 6 |
 
 ---
 
@@ -53,10 +53,10 @@ All team members share responsibility for the following tasks:
 
 | Task | Responsible Member |
 |---|---|
-| GitHub Website Setup and Organization | 王宇妡 |
-| Project Outline and Task Distribution | 王宇妡 |
+| GitHub Website Setup and Organization | 王宇妡 (1130420) |
+| Project Outline and Task Distribution | 王宇妡 (1130420) |
 | Resource Library Organization | All Team Members |
-| Final Project Submission | 邱宥臻 |
+| Final Project Submission | 邱宥臻 (1130425) |
 
 ---
 
