@@ -122,7 +122,31 @@ This resource library provides an organized collection of academic papers, techn
 
 ## 5. Generative AI for Multimedia
 
-(To be completed)
+1. **Denoising Diffusion Probabilistic Models (DDPM)**
+   - Ho, J., Jain, A., & Abbeel, P. (2020).
+   - Academic Research Paper (arXiv), 2020.
+   - https://doi.org/10.48550/arXiv.2006.11239
+
+2. **High-Resolution Image Synthesis with Latent Diffusion Models**
+   - Rombach, R., et al.
+   - Academic Conference Paper (CVPR), 2022.
+   - https://doi.org/10.1109/CVPR52688.2022.01042
+
+3. **Video Diffusion Models**
+   - Ho, J., et al.
+   - Academic Conference Paper (NeurIPS), 2022.
+   - https://arxiv.org/abs/2204.03458
+
+4. **Imagen Video: High Definition Video Generation with Diffusion Models**
+   - Ho, J., et al.
+   - Research Paper (arXiv), 2022.
+   - https://arxiv.org/abs/2210.02303
+
+5. **Text-to-Image — Diffusers Documentation**
+   - Hugging Face.
+   - Official Technical Documentation.
+   - https://huggingface.co/docs/diffusers/using-diffusers/conditional_image_generation
+
 
 
 
