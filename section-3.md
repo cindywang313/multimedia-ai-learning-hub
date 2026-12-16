@@ -49,18 +49,19 @@ Source: Adapted from the author's original Goodnotes illustration with AI assist
 
 ### Image Segmentation Method Comparison
 
-| Feature | Semantic Segmentation | Instance Segmentation | Panoptic Segmentation |
-|---|---|---|---|
-| Main question | Which class does each pixel belong to? | Which object does each pixel belong to? | Which class and which object does every pixel belong to? |
-| Output | One class label per pixel | One mask and class label per detected object | One class label per pixel, plus an instance ID for "things" |
-| Separates touching objects of the same class? | No | Yes | Yes (for "things") |
-| Labels background "stuff" (road, sky)? | Yes | No (countable objects only) | Yes |
-| Representative method | FCN [1] | Mask R-CNN [2] | Task and baselines defined in [3] |
-| Typical metric | Mean IoU (mIoU) [1] | Mask AP [2] | Panoptic Quality (PQ) [3] |
+| Feature | Object Detection | Semantic Segmentation | Instance Segmentation | Panoptic Segmentation |
+|---|---|---|---|---|
+| Main question | Where? | Which class? | Which object? | Both class and object? |
+| Output | Bounding boxes | Class masks | Individual masks | Class + instance IDs |
+| Pixel-level prediction | ❌ | ✅ | ✅ | ✅ |
+| Separates individual objects | ✅ | ❌ | ✅ | ✅ |
+| Labels background | ❌ | ✅ | ❌ | ✅ |
+| Representative method | YOLO | FCN | Mask R-CNN | — |
+| Evaluation metric | Box AP | mIoU | Mask AP | PQ |
 
-*Table 1. Compiled from References [1]–[4].*
+*Table 1. Comparison of object detection and image segmentation methods.*
 
-Note: SAM [4] is not a fourth type of segmentation task. It is a promptable model that outputs class-agnostic masks: it outlines a region without naming its class.
+**Note:** SAM [4] is a promptable segmentation model that generates masks without class labels.
 
 
 ## 4. Real-World Applications
