@@ -181,38 +181,31 @@ This feature provides live captions during online meetings and helps users under
 
 ## 6. Related Learning Modules
 
-### Section 1 – Fundamentals of Multimedia AI
-
-[Explore Section 1](section-1.html)
-
-This section introduces the fundamental concepts of AI, machine learning, deep learning, datasets, training, and inference. These concepts provide the foundation for understanding all multimedia AI applications.
-
-### Section 2 – Image Classification and Object Detection
+### 1. Image Classification and Object Detection
 
 [Explore Section 2](section-2.html)
 
-Image classification and object detection use AI to recognize images and identify objects. Their performance can be evaluated using Accuracy, Precision, Recall, F1-score, IoU, and mAP.
+These tasks require evaluation metrics such as Accuracy, Precision, Recall, IoU, and mAP to measure prediction performance.
 
-### Section 3 – Image Segmentation and Visual Understanding
+### 2. Image Segmentation and Visual Understanding
 
 [Explore Section 3](section-3.html)
 
-Image segmentation provides more detailed visual information by identifying individual pixels. Metrics such as IoU and Dice Score are used to evaluate segmentation performance.
+Segmentation models use IoU and Dice Score to evaluate pixel-level prediction accuracy.
 
-### Section 4 – Speech and Audio Intelligence
+### 3. Speech and Audio Intelligence
 
 [Explore Section 4](section-4.html)
 
-Speech recognition converts spoken language into text and uses Word Error Rate (WER) and Character Error Rate (CER) to evaluate transcription accuracy.
+Speech recognition uses WER and CER to measure transcription errors, while audio classification uses Accuracy and F1-score.
 
-### Section 5 – Generative AI for Multimedia
+### 4. Generative AI for Multimedia
 
 [Explore Section 5](section-5.html)
 
-Generative AI creates new multimedia content, such as images and videos. Evaluation metrics such as FID and CLIPScore help assess generated content quality.
+Generative models can be evaluated using FID and CLIPScore to analyze image quality and text-image alignment.
 
-These five modules demonstrate different multimedia AI technologies. Section 6 connects these technologies through evaluation metrics, real-world applications, and limitations.
-
+All these modules require evaluation to understand model performance, limitations, and reliability.
 ## 7. Learning Reflection
 
 - Key Learning Points:
