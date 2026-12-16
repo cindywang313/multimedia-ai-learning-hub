@@ -49,19 +49,11 @@
 
 The following workflow illustrates the main stages of a multimedia AI system, from input data to evaluation and improvement.
 
-```mermaid
-flowchart TD
-    A["Input Data<br/>Image / Video / Audio"]
-    B["Preprocessing<br/>Resize / Normalize / Noise Reduction"]
-    C["AI Model<br/>Classification / Detection / Recognition / Generation"]
-    D["Model Output<br/>Predictions / Generated Results"]
-    E["Evaluation<br/>Accuracy / IoU / WER / FID"]
-    F["Analysis and Improvement<br/>Robustness / Bias / Limitations"]
+<img src="workflow.png"
 
-    A --> B --> C --> D --> E --> F
-    F -.-> B
+     alt="Multimedia AI Evaluation Workflow"
 
-```
+     style="width:100%; max-width:800px; height:auto;">
 ## 3. Technical Comparison
 
 ### Task-Specific Evaluation Metrics Comparison
