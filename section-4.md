@@ -18,7 +18,7 @@ Audio intelligence uses machine learning to analyze speech and other sounds. Dif
 
 **Sound classification** assigns labels such as *dog barking*, *rain*, or *siren* to audio. Google's pretrained YAMNet model predicts scores for 521 audio-event classes.
 
-**Speaker recognition** analyzes speaker-specific voice characteristics. Speaker verification checks whether a recording matches a claimed speaker. SpeechBrain provides a pretrained ECAPA-TDNN system for this task.
+**Speaker verification** analyzes speaker-specific voice characteristics. Speaker verification checks whether a recording matches a claimed speaker. SpeechBrain provides a pretrained ECAPA-TDNN system for this task.
 
 ### Spectrograms and Pretrained Models
 
