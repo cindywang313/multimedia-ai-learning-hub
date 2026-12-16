@@ -181,31 +181,29 @@ This feature provides live captions during online meetings and helps users under
 
 ## 6. Related Learning Modules
 
-### 1. Image Classification and Object Detection
+### Image Classification and Object Detection
 
-[Explore Section 2](section-2.html)
+[Explore Section 2](https://cindywang313.github.io/multimedia-ai-learning-hub/section-2.html)
 
-These tasks require evaluation metrics such as Accuracy, Precision, Recall, IoU, and mAP to measure prediction performance.
+These tasks are related to Accuracy, Precision, Recall, F1-score, and mAP, which are used to evaluate AI prediction performance.
 
-### 2. Image Segmentation and Visual Understanding
+### Image Segmentation and Visual Understanding
 
-[Explore Section 3](section-3.html)
+[Explore Section 3](https://cindywang313.github.io/multimedia-ai-learning-hub/section-3.html)
 
-Segmentation models use IoU and Dice Score to evaluate pixel-level prediction accuracy.
+Image segmentation is evaluated using IoU and Dice Score to measure pixel-level prediction accuracy.
 
-### 3. Speech and Audio Intelligence
+### Speech and Audio Intelligence
 
-[Explore Section 4](section-4.html)
+[Explore Section 4](https://cindywang313.github.io/multimedia-ai-learning-hub/section-4.html)
 
-Speech recognition uses WER and CER to measure transcription errors, while audio classification uses Accuracy and F1-score.
+Speech recognition uses WER and CER to measure transcription errors. Background noise and different accents may also affect recognition performance.
 
-### 4. Generative AI for Multimedia
+### Generative AI for Multimedia
 
-[Explore Section 5](section-5.html)
+[Explore Section 5](https://cindywang313.github.io/multimedia-ai-learning-hub/section-5.html)
 
-Generative models can be evaluated using FID and CLIPScore to analyze image quality and text-image alignment.
-
-All these modules require evaluation to understand model performance, limitations, and reliability.
+Generative AI can be evaluated using FID and CLIPScore to analyze image quality and text-image alignment.
 ## 7. Learning Reflection
 
 - Key Learning Points:
