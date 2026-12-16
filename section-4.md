@@ -28,15 +28,8 @@ A waveform shows how signal amplitude varies over time. A **spectrogram** shows 
 
 ### A Simplified Audio AI Processing Pipeline
 
-```mermaid
-flowchart TD
-    A[Recorded audio] --> B[Digital waveform]
-    B --> C[Optional preprocessing and feature extraction]
-    C --> D[Pretrained audio model]
-    D --> E[Speech recognition: text]
-    D --> F[Sound classification: event labels]
-    D --> G[Speaker verification: match score]
-```
+<img width="778" height="774" alt="image" src="https://github.com/user-attachments/assets/6a5cef4e-4185-4ea4-be4c-f3cd507aa196" />
+
 
 *Figure 1. Student-adapted conceptual diagram, prepared with AI assistance based on References. The processing stages vary by model; spectrogram extraction is not always required.*
 
