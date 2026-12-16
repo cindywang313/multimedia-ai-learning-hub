@@ -87,7 +87,40 @@ This resource library provides an organized collection of academic papers, techn
 
 ## 3. Image Segmentation and Visual Understanding
 
-(To be completed)
+1. **Fully Convolutional Networks for Semantic Segmentation (FCN)**
+   - Long, J., Shelhamer, E., & Darrell, T. (2015).
+   - IEEE Conference on Computer Vision and Pattern Recognition (CVPR).
+   - https://doi.org/10.1109/CVPR.2015.7298965
+
+2. **Mask R-CNN**
+   - He, K., Gkioxari, G., Dollár, P., & Girshick, R. (2017).
+   - IEEE International Conference on Computer Vision (ICCV).
+   - https://doi.org/10.1109/ICCV.2017.322
+
+3. **Panoptic Segmentation**
+   - Kirillov, A., He, K., Girshick, R., Rother, C., & Dollár, P. (2019).
+   - IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR).
+   - https://doi.org/10.1109/CVPR.2019.00963
+
+4. **Segment Anything (SAM)**
+   - Kirillov, A., et al. (2023).
+   - IEEE/CVF International Conference on Computer Vision (ICCV).
+   - https://doi.org/10.1109/ICCV51070.2023.00371
+
+5. **The Cityscapes Dataset for Semantic Urban Scene Understanding**
+   - Cordts, M., et al. (2016).
+   - IEEE Conference on Computer Vision and Pattern Recognition (CVPR).
+   - https://doi.org/10.1109/CVPR.2016.350
+
+6. **Background Features in Google Meet, Powered by Web ML**
+   - Google Research. (2020).
+   - Official Technical Blog Post.
+   - https://research.google/blog/background-features-in-google-meet-powered-by-web-ml/
+
+7. **Image Segmentation**
+   - TensorFlow.
+   - Official Technical Tutorial.
+   - https://www.tensorflow.org/tutorials/images/segmentation
 
 
 
