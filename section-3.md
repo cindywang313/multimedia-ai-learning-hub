@@ -31,13 +31,19 @@ Pretrained models make segmentation usable without training from the beginning. 
 
 ![Figure 1](image%20segmentation.png)
 
-Figure 1. The same street scene shown as (a) object detection, (b) semantic segmentation, and (c) instance segmentation.
+Figure 1. Comparison of (a) object detection, (b) semantic segmentation, (c) instance segmentation, and (d) panoptic segmentation.
 
-In (a), each box includes background pixels. In (b), both touching cars share one color because they have the same class. In (c), the cars use two shades of one color: both are labeled car, but each is a separate instance. The zoomed grid shows that each pixel stores a class label.
+In (a), bounding boxes locate objects but also include background pixels.
 
-This is a student-created conceptual illustration, not actual model output.
+In (b), both cars share the same color because they belong to the same class. The zoomed grid shows that each pixel has a class label.
 
-Source: Illustration drawn by the author using Goodnotes, based on References [1], [2], and [3].
+In (c), the two cars have different colors because they are treated as separate instances.
+
+In (d), panoptic segmentation combines semantic and instance segmentation. It distinguishes individual cars and people while also labeling background regions such as roads, vegetation, and sky.
+
+This is a conceptual illustration, not actual model output.
+
+Source: Adapted from the author's original Goodnotes illustration with AI assistance, based on References [1], [2], and [3].
 
 ## 3. Technical Comparison
 
