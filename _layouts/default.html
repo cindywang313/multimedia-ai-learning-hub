@@ -1,0 +1,376 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | default: "Multimedia AI Learning Hub" }}</title>
+
+  <script>
+    const savedTheme = localStorage.getItem("theme");
+    document.documentElement.dataset.theme =
+      savedTheme || "light";
+  </script>
+
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f0f5fa;
+      --surface: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --primary: #163954;
+      --accent: #087ea4;
+      --border: #d9e3ec;
+    }
+
+    [data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #0b1422;
+      --surface: #17263a;
+      --text: #e2e8f0;
+      --muted: #a5b4c6;
+      --primary: #142d44;
+      --accent: #67d3ee;
+      --border: #304258;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 18px 5%;
+    }
+
+    .brand {
+      font-size: 22px;
+      font-weight: 700;
+    }
+
+    .course {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-top: 14px;
+    }
+
+    nav a {
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    button {
+      margin-left: auto;
+      padding: 8px 16px;
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      cursor: pointer;
+      font: inherit;
+    }
+
+    main {
+      max-width: 1150px;
+      margin: 30px auto;
+      padding: 36px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+
+    h1 {
+      font-size: clamp(28px, 4vw, 42px);
+      line-height: 1.3;
+    }
+
+    h2 {
+      margin-top: 40px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--border);
+    }
+
+    h3 {
+      margin-top: 26px;
+    }
+
+    hr {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 30px 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 6px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+    }
+
+    th, td {
+      border: 1px solid var(--border);
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background: var(--primary);
+      color: white;
+    }
+
+    tr:nth-child(even) {
+      background: var(--bg);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    .chapter-nav, .page-toc {
+      padding: 20px;
+      margin-bottom: 25px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    .chapter-links {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px 24px;
+      margin-top: 10px;
+    }
+
+    .hero {
+      background: var(--primary);
+      color: white;
+      padding: 40px;
+      border-radius: 12px;
+      margin-bottom: 30px;
+    }
+
+    .module-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .module-card {
+      display: block;
+      padding: 24px;
+      color: var(--text);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      text-decoration: none;
+      transition: border-color 0.2s;
+    }
+
+    .module-card:hover {
+      border-color: var(--accent);
+      text-decoration: none;
+    }
+
+    .module-card h3 {
+      color: var(--accent);
+      margin: 10px 0;
+    }
+
+    .module-card small {
+      color: var(--muted);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      padding: 24px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        padding: 18px;
+      }
+
+      main {
+        margin: 16px;
+        padding: 20px;
+      }
+
+      nav {
+        gap: 12px;
+      }
+
+      .chapter-links,
+      .module-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="course">
+      EEB322 – Introduction to Multimedia Communications
+    </div>
+
+    <div class="brand">
+      Group 16 | Multimedia AI Learning Hub
+    </div>
+
+    <nav>
+      <a href="{{ '/' | relative_url }}">Home</a>
+      <a href="{{ '/' | relative_url }}#learning-roadmap">Sections</a>
+      <a href="{{ '/resources.html' | relative_url }}">Resource Library</a>
+      <a href="{{ '/contributions.html' | relative_url }}">Contributions</a>
+
+      <button id="theme-toggle"
+              onclick="toggleTheme()">
+        ☾ Dark mode
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    {% if page.url contains 'section-' %}
+
+    <div class="chapter-nav">
+      <strong>Learning Modules</strong>
+
+      <div class="chapter-links">
+        <a href="{{ '/section-1.html' | relative_url }}">01. Multimedia AI Fundamentals</a>
+        <a href="{{ '/section-2.html' | relative_url }}">02. Classification and Detection</a>
+        <a href="{{ '/section-3.html' | relative_url }}">03. Image Segmentation</a>
+        <a href="{{ '/section-4.html' | relative_url }}">04. Speech and Audio</a>
+        <a href="{{ '/section-5.html' | relative_url }}">05. Generative AI</a>
+        <a href="{{ '/section-6.html' | relative_url }}">06. Evaluation and Limitations</a>
+      </div>
+    </div>
+
+    <div class="page-toc" id="page-toc" hidden>
+      <strong>In This Section</strong>
+      <ul id="toc-list"></ul>
+    </div>
+
+    {% endif %}
+
+    <article id="content">
+      {{ content }}
+    </article>
+
+  </main>
+
+  <footer>
+    EEB322 Final Group Project · Group 16<br>
+    Yuan Ze University · 2026
+  </footer>
+
+  <script>
+    function updateButton() {
+      const dark =
+        document.documentElement.dataset.theme === "dark";
+
+      const button =
+        document.getElementById("theme-toggle");
+
+      button.textContent =
+        dark ? "☀ Light mode" : "☾ Dark mode";
+
+      button.setAttribute("aria-pressed", String(dark));
+    }
+
+    function toggleTheme() {
+      const current =
+        document.documentElement.dataset.theme;
+
+      const next =
+        current === "dark" ? "light" : "dark";
+
+      document.documentElement.dataset.theme = next;
+      localStorage.setItem("theme", next);
+
+      updateButton();
+    }
+
+    updateButton();
+
+    const toc = document.getElementById("toc-list");
+
+    if (toc) {
+      const headings =
+        document.querySelectorAll("#content h2");
+
+      headings.forEach((heading, index) => {
+        if (!heading.id) {
+          heading.id = "heading-" + index;
+        }
+
+        const li = document.createElement("li");
+        const link = document.createElement("a");
+
+        link.href = "#" + heading.id;
+        link.textContent = heading.textContent;
+
+        li.appendChild(link);
+        toc.appendChild(li);
+      });
+
+      if (headings.length > 0) {
+        document.getElementById("page-toc").hidden = false;
+      }
+    }
+
+    document.querySelectorAll("#content table").forEach(
+      table => {
+        const wrapper = document.createElement("div");
+        wrapper.className = "table-wrap";
+        table.parentNode.insertBefore(wrapper, table);
+        wrapper.appendChild(table);
+      }
+    );
+  </script>
+
+</body>
+</html>
