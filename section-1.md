@@ -1,3 +1,7 @@
+---
+layout: default
+title: "Section 1 – Fundamentals of Multimedia AI"
+---
 
 # Section 1 – Fundamentals of Multimedia AI
 
@@ -161,11 +165,11 @@ YouTube uses speech recognition technology to generate captions from video audio
 
 ## 6. Related Learning Modules
 
-### [Section 2 – Image Classification and Object Detection](section-2.md)
+### [Section 2 – Image Classification and Object Detection](section-2.html)
 
 Machine learning, labeled datasets, and deep learning provide the foundation for image classification and object detection. Section 2 further explains how AI models identify visual categories and locate objects within images.
 
-### [Section 5 – Generative AI for Multimedia](section-5.md)
+### [Section 5 – Generative AI for Multimedia](section-5.html)
 
 Model training and learned representations are also important in generative AI. Section 5 extends these fundamental concepts to the generation of new multimedia content.
 
@@ -191,8 +195,3 @@ ChatGPT was used to assist with report organization, English grammar correction,
 
 The technical references are academic publications and official documentation rather than AI-generated answers.
 
-
----
-
-[← Back to Homepage](https://cindywang313.github.io/multimedia-ai-learning-hub/) ·
-[Next: Section 2 →](section-2.md)
