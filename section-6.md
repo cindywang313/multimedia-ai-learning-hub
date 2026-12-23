@@ -107,6 +107,7 @@ Object detection helps identify pedestrians, vehicles, and traffic signs. Sensor
 **References:**
 - Waymo Driver: (<https://waymo.com/waymo-driver/>)
 - Waymo Safety Research: (<https://waymo.com/safety/research/>)
+
 ### Application 2: Speech Recognition
 
 **Real-world Example: Google Meet**
@@ -141,6 +142,7 @@ This feature provides live captions during online meetings and helps users under
   (<https://support.google.com/meet/answer/15077804>)
 - Google Meet Accessibility:
   (<https://support.google.com/meet/answer/16175468>)
+
 ## 5. Curated Learning Resources
 
 ### Resource 1— Classification Evaluation
@@ -213,6 +215,7 @@ Speech recognition uses WER and CER to measure transcription errors. Background 
 [Explore Section 5](section-5.html)
 
 Generative AI can be evaluated using FID and CLIPScore to analyze image quality and text-image alignment.
+
 ## 7. Learning Reflection
 
 - Key Learning Points:
