@@ -1,0 +1,11 @@
+title: Multimedia AI Learning Hub
+description: EEB322 Final Group Project - Group 16
+
+markdown: kramdown
+
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: default
