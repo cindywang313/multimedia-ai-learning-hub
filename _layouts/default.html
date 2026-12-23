@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,9 +6,10 @@
   <title>{{ page.title | default: "Multimedia AI Learning Hub" }}</title>
 
   <script>
-    const savedTheme = localStorage.getItem("theme");
+    let savedTheme;
+    try { savedTheme = localStorage.getItem("theme"); } catch (_) {}
     document.documentElement.dataset.theme =
-      savedTheme || "light";
+      savedTheme === "dark" ? "dark" : "light";
   </script>
 
   <style>
@@ -130,10 +130,44 @@
       margin: 30px 0;
     }
 
-    img {
+    #content img {
+      display: block;
+      width: auto;
       max-width: 100%;
       height: auto;
+      max-height: 850px;
+      object-fit: contain;
+      margin: 20px auto;
       border-radius: 6px;
+    }
+
+    #content img[src$="mermaid-diagram-2026-12-16-084838.png"] {
+      width: 280px;
+      max-height: none;
+    }
+
+    #content a { overflow-wrap: anywhere; }
+    #content h2, #content h3 { scroll-margin-top: 16px; }
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    .page-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      justify-content: center;
+      border-top: 1px solid var(--border);
+      margin-top: 32px;
+      padding-top: 20px;
+    }
+
+    .page-nav a {
+      padding: 8px 12px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
     }
 
     table {
@@ -300,6 +334,27 @@
       {{ content }}
     </article>
 
+    {% if page.url != '/' and page.url != '/index.html' %}
+      <nav class="page-nav" aria-label="Page navigation">
+        {% if page.url contains 'section-' %}
+          {% assign number = page.url | remove: '/section-' | remove: '.html' | plus: 0 %}
+          {% if number > 1 %}
+            {% assign prev = number | minus: 1 %}
+            {% assign prev_url = '/section-' | append: prev | append: '.html' %}
+            <a href="{{ prev_url | relative_url }}">← Previous: Section {{ prev }}</a>
+          {% endif %}
+          <a href="{{ '/' | relative_url }}">↑ Back to Homepage</a>
+          {% if number < 6 %}
+            {% assign next = number | plus: 1 %}
+            {% assign next_url = '/section-' | append: next | append: '.html' %}
+            <a href="{{ next_url | relative_url }}">Next: Section {{ next }} →</a>
+          {% endif %}
+        {% else %}
+          <a href="{{ '/' | relative_url }}">↑ Back to Homepage</a>
+        {% endif %}
+      </nav>
+    {% endif %}
+
   </main>
 
   <footer>
@@ -329,7 +384,7 @@
         current === "dark" ? "light" : "dark";
 
       document.documentElement.dataset.theme = next;
-      localStorage.setItem("theme", next);
+      try { localStorage.setItem("theme", next); } catch (_) {}
 
       updateButton();
     }
@@ -374,15 +429,3 @@
 
 </body>
 </html>
-
-{% if page.url contains 'section-6' %}
-
-#content img {
-  width: 280px !important;
-  max-width: 100% !important;
-  height: auto !important;
-  display: block;
-  margin: 20px auto;
-}
-
-{% endif %}
