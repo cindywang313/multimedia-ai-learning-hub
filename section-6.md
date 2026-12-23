@@ -54,6 +54,7 @@ The following workflow illustrates the main stages of a multimedia AI system, fr
        alt="Multimedia AI Evaluation Workflow"
        style="width: 280px; max-width: 100%; height: auto;">
 </p>
+
 ## 3. Technical Comparison
 
 ### Task-Specific Evaluation Metrics Comparison
