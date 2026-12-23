@@ -231,4 +231,4 @@ The information was reviewed and cross-checked against the original sources befo
 
 All diagrams and comparison tables created for this section were prepared for educational purposes.
 [← Previous: Section 5](section-5.md) |
-[Back to Homepage](README.md)
+[← Back to Homepage]({{ '/' | relative_url }})
