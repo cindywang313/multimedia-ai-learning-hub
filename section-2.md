@@ -181,6 +181,6 @@ Academic papers and official documentation are used as technical references. AI-
 ---
 
 [← Previous: Section 1](section-1.md) |
-[Back to Homepage](README.md) |
+[← Back to Homepage](https://cindywang313.github.io/multimedia-ai-learning-hub/) |
 [Next: Section 3 →](section-3.md)
 
