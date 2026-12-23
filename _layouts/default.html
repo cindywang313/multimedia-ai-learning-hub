@@ -282,22 +282,17 @@
 
     /* Learning chapter cards: shared by all six sections. */
     .chapter-page main {
-      background: transparent;
-      border: 0;
-      padding: 0 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 36px;
     }
 
     .chapter-page .chapter-intro {
-      background: linear-gradient(130deg, #173954, #245f70);
+      background: var(--primary);
       color: #fff;
-      border-radius: 20px;
-      padding: clamp(24px, 4vw, 44px);
+      border-radius: 12px;
+      padding: clamp(24px, 4vw, 40px);
       margin: 0 0 22px;
-      box-shadow: 0 12px 30px #16395415;
-    }
-
-    [data-theme="dark"] .chapter-intro {
-      background: linear-gradient(130deg, #19374e, #205061);
     }
 
     .chapter-intro h1 {
@@ -314,9 +309,9 @@
 
     .chapter-page .chapter-nav,
     .chapter-page .page-toc {
-      background: var(--surface);
+      background: var(--bg);
       padding: 20px 24px;
-      border-radius: 16px;
+      border-radius: 10px;
       margin-bottom: 16px;
     }
 
@@ -342,34 +337,16 @@
     }
 
     .chapter-block {
-      --block-bg: #edf4fa;
-      --block-accent: #32658d;
-      --block-line: #cedfea;
+      --block-bg: var(--bg);
+      --block-accent: var(--text);
+      --block-line: var(--border);
       background: var(--block-bg);
       border: 1px solid var(--block-line);
-      border-left: 5px solid var(--block-accent);
-      border-radius: 16px;
-      padding: clamp(20px, 3.5vw, 36px);
-      margin: 22px 0;
-      box-shadow: 0 5px 16px #16395408;
+      border-radius: 10px;
+      padding: clamp(20px, 3.5vw, 32px);
+      margin: 20px 0;
       min-width: 0;
     }
-
-    .chapter-block[data-kind="2"] { --block-bg: #eaf5f3; --block-accent: #267468; --block-line: #c6e3db; }
-    .chapter-block[data-kind="3"] { --block-bg: #f0edf9; --block-accent: #66539c; --block-line: #ddd6ee; }
-    .chapter-block[data-kind="4"] { --block-bg: #fbf3e5; --block-accent: #996622; --block-line: #edddbf; }
-    .chapter-block[data-kind="5"] { --block-bg: #ebf3fa; --block-accent: #32658d; --block-line: #d0e1ef; }
-    .chapter-block[data-kind="6"] { --block-bg: #ebf5f3; --block-accent: #267468; --block-line: #c6e3db; }
-    .chapter-block[data-kind="7"] { --block-bg: #f4eef8; --block-accent: #82538e; --block-line: #e5d6ec; }
-    .chapter-block[data-kind="8"] { --block-bg: #f0f3f6; --block-accent: #586b80; --block-line: #d6dfe7; }
-
-    [data-theme="dark"] .chapter-block { --block-bg: #182c3e; --block-accent: #85b9e1; --block-line: #35526a; }
-    [data-theme="dark"] .chapter-block[data-kind="2"],
-    [data-theme="dark"] .chapter-block[data-kind="6"] { --block-bg: #173631; --block-accent: #79c9b3; --block-line: #31584e; }
-    [data-theme="dark"] .chapter-block[data-kind="3"] { --block-bg: #2a2541; --block-accent: #b7a5f1; --block-line: #4c4067; }
-    [data-theme="dark"] .chapter-block[data-kind="4"] { --block-bg: #352b20; --block-accent: #edc07a; --block-line: #645038; }
-    [data-theme="dark"] .chapter-block[data-kind="7"] { --block-bg: #33263d; --block-accent: #d1a4df; --block-line: #5c4468; }
-    [data-theme="dark"] .chapter-block[data-kind="8"] { --block-bg: #253240; --block-accent: #a7bacd; --block-line: #435467; }
 
     .chapter-block > h2 {
       color: var(--block-accent);
@@ -402,7 +379,7 @@
     .chapter-block li + li { margin-top: 6px; }
 
     @media (max-width: 700px) {
-      .chapter-page main { margin: 18px 12px; padding: 0; }
+      .chapter-page main { margin: 16px; padding: 20px; }
       .chapter-page .page-toc ul { grid-template-columns: 1fr; }
       .chapter-block { margin: 16px 0; }
       .chapter-page .chapter-nav, .chapter-page .page-toc { padding: 16px; }
