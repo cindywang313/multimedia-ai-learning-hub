@@ -230,5 +230,4 @@ Technical information was referenced from official documentation, research publi
 The information was reviewed and cross-checked against the original sources before being included in this section.
 
 All diagrams and comparison tables created for this section were prepared for educational purposes.
-[← Previous: Section 5](section-5.md) |
-[← Back to Homepage]({{ '/' | relative_url }})
+[← Previous: Section 5](section-5.html) | [← Back to Homepage](https://cindywang313.github.io/multimedia-ai-learning-hub/)
