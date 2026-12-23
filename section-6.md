@@ -1,3 +1,7 @@
+---
+layout: default
+title: "Section 6 – Applications, Evaluation, and Limitations"
+---
 
 # Section 6 – Applications, Evaluation, and Limitations
 
@@ -11,36 +15,36 @@
 
 - Accuracy and Task-Specific Evaluation Metrics:
   AI performance must be evaluated using appropriate metrics based on the specific task. Accuracy measures the proportion of correct predictions among all predictions, while Precision, Recall, and F1-score provide additional information about classification performance. For object detection and image segmentation, IoU and mAP are commonly used to evaluate localization and prediction quality. Speech recognition systems use Word Error Rate (WER) to measure transcription errors. Therefore, a single metric cannot fully represent the performance of every multimedia AI system.
-  (https://scikit-learn.org/stable/modules/model_evaluation.html)
+  (<https://scikit-learn.org/stable/modules/model_evaluation.html>)
   
 - Robustness:
   Robustness refers to the ability of an AI system to maintain reliable performance under different conditions. Multimedia AI systems may encounter changes in lighting, image quality, background noise, accents, or unexpected input data. These environmental changes can affect the accuracy of image recognition, object detection, and speech recognition. To improve robustness, AI systems should be tested under various conditions rather than only using ideal testing environments. Continuous monitoring and additional testing can help identify performance problems after deployment.
-  (https://www.nist.gov/itl/ai-risk-management-framework)
+  (<https://www.nist.gov/itl/ai-risk-management-framework>)
   
 - AI Bias:
   AI bias occurs when an AI system produces unfair or unequal results for different groups of people. One possible cause is an unbalanced or unrepresentative training dataset, which may cause the model to perform better for some groups than others. For example, facial recognition systems may show different error rates across demographic groups. Bias can affect image recognition, speech recognition, and other AI applications. To reduce bias, developers should use diverse datasets, evaluate model performance across different groups, and regularly review potential unfair outcomes.
-  (https://doi.org/10.6028/NIST.SP.1270)
-  (https://pages.nist.gov/frvt/html/frvt_demographics.html)
+  (<https://doi.org/10.6028/NIST.SP.1270>)
+  (<https://pages.nist.gov/frvt/html/frvt_demographics.html>)
   
 - Privacy:
   Privacy is an important concern when AI systems collect, process, and store personal information. Multimedia AI applications may use facial images, voice recordings, videos, and other sensitive data for training or prediction. If personal information is collected or processed without appropriate protection, it may lead to data leakage, unauthorized access, or misuse. Developers should apply data protection measures, limit unnecessary data collection, and obtain appropriate consent when required. Privacy protection should be considered throughout the development and deployment of AI systems.
-  (https://ico.org.uk/media/for-organizations/documents/4022261/how-to-use-ai-and-personal-data.pdf)
-  (https://www.nist.gov/itl/ai-risk-management-framework)
+  (<https://ico.org.uk/media/for-organizations/documents/4022261/how-to-use-ai-and-personal-data.pdf>)
+  (<https://www.nist.gov/itl/ai-risk-management-framework>)
   
 - Copyright:
   Copyright is an important legal issue in multimedia AI, especially in generative AI applications. AI models may be trained using images, videos, music, and written materials that are protected by copyright. This raises questions about whether copyrighted materials can be used for AI training and who owns the copyright of AI-generated content. The legal treatment of AI-generated works and training data may vary across countries and jurisdictions. Developers and users should consider licensing requirements, copyright permissions, and intellectual property risks when using AI-generated or training materials.
-  (https://www.wipo.int/publications/en/details.jsp?id=4713&plang=EN&)
-  (https://copyright.gov/AI/)
+  (<https://www.wipo.int/publications/en/details.jsp?id=4713&plang=EN&>)
+  (<https://copyright.gov/AI/>)
   
 - Real-World Deployments:
   Real-world deployment refers to the use of AI systems in practical environments rather than only in research or testing environments. Multimedia AI is widely applied in areas such as autonomous driving, medical imaging, facial recognition, voice assistants, and automatic speech transcription. Before deployment, AI systems should be tested to evaluate their accuracy, reliability, safety, and potential risks. After deployment, continuous monitoring is also necessary because real-world conditions may change and unexpected problems may occur. Successful deployment requires not only good model performance but also appropriate data protection, human oversight, and risk management.
-  (https://www.nist.gov/itl/ai-risk-management-framework)
-  (https://www.nist.gov/publications/challenges-monitoring-deployed-ai-systems-center-ai-standards-and-innovation)
+  (<https://www.nist.gov/itl/ai-risk-management-framework>)
+  (<https://www.nist.gov/publications/challenges-monitoring-deployed-ai-systems-center-ai-standards-and-innovation>)
   
 - AI Failure Cases:
   AI failure cases refer to situations in which an AI system produces incorrect, unreliable, or unexpected results. For example, image recognition systems may misclassify objects when images contain unusual lighting, visual noise, or adversarial modifications. Speech recognition systems may also produce incorrect transcripts when recordings contain background noise or unfamiliar accents. These failures may result from limitations in training data, model design, or unexpected input conditions. To reduce failures, AI systems should undergo extensive testing, robustness evaluation, and continuous monitoring, with human intervention when necessary.
-  (https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf)
-  (https://pages.nist.gov/frvt/html/frvt_demographics.html)
+  (<https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf>)
+  (<https://pages.nist.gov/frvt/html/frvt_demographics.html>)
 
 
 ## 2. Technical Illustration
@@ -69,6 +73,8 @@ Different AI tasks require different evaluation metrics to measure their perform
 | Speech Recognition | WER, CER | Measure transcription errors |
 | Audio Classification | Accuracy, F1-score | Measure sound classification performance |
 | Image Generation | FID, CLIPScore | Evaluate image quality and text-image alignment |
+
+**Sources for classification, detection, and speech recognition:** the scikit-learn documentation, COCO benchmark, and Hugging Face evaluation course listed under Curated Learning Resources.
 
 ## 4. Real-World Applications
 
@@ -99,8 +105,8 @@ Object detection helps identify pedestrians, vehicles, and traffic signs. Sensor
 - Unusual traffic situations may require more advanced decision-making.
 
 **References:**
-- Waymo Driver: (https://waymo.com/waymo-driver/)
-- Waymo Safety Research: (https://waymo.com/safety/research/)
+- Waymo Driver: (<https://waymo.com/waymo-driver/>)
+- Waymo Safety Research: (<https://waymo.com/safety/research/>)
 ### Application 2: Speech Recognition
 
 **Real-world Example: Google Meet**
@@ -132,9 +138,9 @@ This feature provides live captions during online meetings and helps users under
 
 **References:**
 - Google Meet Live Captions:
-  (https://support.google.com/meet/answer/15077804)
+  (<https://support.google.com/meet/answer/15077804>)
 - Google Meet Accessibility:
-  (https://support.google.com/meet/answer/16175468)
+  (<https://support.google.com/meet/answer/16175468>)
 ## 5. Curated Learning Resources
 
 ### Resource 1— Classification Evaluation
@@ -142,7 +148,7 @@ This feature provides live captions during online meetings and helps users under
 - Title:Model Evaluation: Quantifying the Quality of Predictions
 - Author / Organization: Scikit-learn Developers
 - Type and Year: Official Documentation, continuously updated
-- DOI / URL: https://scikit-learn.org/stable/modules/model_evaluation.html?utm_source
+- DOI / URL: <https://scikit-learn.org/stable/modules/model_evaluation.html>
 - Supported Concept: Accuracy, Precision, Recall, F1-score
 - Learning Value: Explains how to evaluate classification models using different metrics.
 
@@ -151,7 +157,7 @@ This feature provides live captions during online meetings and helps users under
 - Title: Microsoft COCO Dataset
 - Author / Organization: Microsoft and COCO Contributors
 - Type and Year: Dataset and Evaluation Benchmark, 2014 onward
-- DOI / URL: https://cocodataset.org/
+- DOI / URL: <https://cocodataset.org/>
 - Supported Concept: Object Detection, IoU, mAP
 - Learning Value: Provides a widely used benchmark for understanding object detection performance.
 
@@ -160,7 +166,7 @@ This feature provides live captions during online meetings and helps users under
 - Title: Automatic Speech Recognition Evaluation
 - Author / Organization: Hugging Face
 - Type and Year: Online Learning Course, continuously updated
-- DOI / URL: https://huggingface.co/learn/audio-course/chapter5/evaluation
+- DOI / URL: <https://huggingface.co/learn/audio-course/chapter5/evaluation>
 - Supported Concept: Speech Recognition, WER
 - Learning Value: Explains how speech recognition systems are evaluated using error rates.
 
@@ -169,7 +175,7 @@ This feature provides live captions during online meetings and helps users under
 - Title:  AI Robustness and Risk
 - Author / Organization: National Institute of Standards and Technology (NIST)
 - Type and Year: Technical Framework, 2023
-- DOI / URL: https://doi.org/10.6028/NIST.AI.100-1
+- DOI / URL: <https://doi.org/10.6028/NIST.AI.100-1>
 - Supported Concept: Robustness, Trustworthiness, AI Risks
 - Learning Value: Provides a framework for identifying, assessing, and managing AI risks.
 
@@ -178,7 +184,7 @@ This feature provides live captions during online meetings and helps users under
 - Title: Generative AI and Intellectual Property
 - Author / Organization: World Intellectual Property Organization (WIPO)
 - Type and Year: Official Online Resource
-- DOI / URL: https://www.wipo.int/about-ip/en/frontier_technologies/ai/
+- DOI / URL: <https://www.wipo.int/about-ip/en/frontier_technologies/ai/>
 - Supported Concept: Copyright, Generative AI, Intellectual Property
 - Learning Value: Introduces intellectual property issues related to artificial intelligence.
 
@@ -186,25 +192,25 @@ This feature provides live captions during online meetings and helps users under
 
 ### Image Classification and Object Detection
 
-[Explore Section 2](https://cindywang313.github.io/multimedia-ai-learning-hub/section-2.html)
+[Explore Section 2](section-2.html)
 
 These tasks are related to Accuracy, Precision, Recall, F1-score, and mAP, which are used to evaluate AI prediction performance.
 
 ### Image Segmentation and Visual Understanding
 
-[Explore Section 3](https://cindywang313.github.io/multimedia-ai-learning-hub/section-3.html)
+[Explore Section 3](section-3.html)
 
 Image segmentation is evaluated using IoU and Dice Score to measure pixel-level prediction accuracy.
 
 ### Speech and Audio Intelligence
 
-[Explore Section 4](https://cindywang313.github.io/multimedia-ai-learning-hub/section-4.html)
+[Explore Section 4](section-4.html)
 
 Speech recognition uses WER and CER to measure transcription errors. Background noise and different accents may also affect recognition performance.
 
 ### Generative AI for Multimedia
 
-[Explore Section 5](https://cindywang313.github.io/multimedia-ai-learning-hub/section-5.html)
+[Explore Section 5](section-5.html)
 
 Generative AI can be evaluated using FID and CLIPScore to analyze image quality and text-image alignment.
 ## 7. Learning Reflection
@@ -231,4 +237,3 @@ Technical information was referenced from official documentation, research publi
 The information was reviewed and cross-checked against the original sources before being included in this section.
 
 All diagrams and comparison tables created for this section were prepared for educational purposes.
-[← Previous: Section 5](section-5.html) | [← Back to Homepage](https://cindywang313.github.io/multimedia-ai-learning-hub/)
