@@ -1,3 +1,7 @@
+---
+layout: default
+title: "Team Contributions"
+---
 
 # Team Contributions
 
@@ -57,7 +61,3 @@ All team members share responsibility for the following tasks:
 | Project Outline and Task Distribution | 王宇妡 (1130420) |
 | Resource Library Organization | All Team Members |
 | Final Project Submission | 邱宥臻 (1130425) |
-
----
-
-[← Back to Homepage](README.md)

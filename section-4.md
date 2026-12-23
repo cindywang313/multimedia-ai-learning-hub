@@ -1,3 +1,7 @@
+---
+layout: default
+title: "Section 4 – Speech and Audio Intelligence"
+---
 
 # Section 4 – Speech and Audio Intelligence
 
@@ -28,7 +32,7 @@ A waveform shows how signal amplitude varies over time. A **spectrogram** shows 
 
 ### A Simplified Audio AI Processing Pipeline
 
-<img width="778" height="774" alt="image" src="https://github.com/user-attachments/assets/6a5cef4e-4185-4ea4-be4c-f3cd507aa196" />
+<img width="778" height="774" alt="Audio AI processing pipeline" src="https://github.com/user-attachments/assets/6a5cef4e-4185-4ea4-be4c-f3cd507aa196" />
 
 
 *Figure 1. Student-adapted conceptual diagram, prepared with AI assistance based on References. The processing stages vary by model; spectrogram extraction is not always required.*
@@ -49,11 +53,11 @@ A waveform shows how signal amplitude varies over time. A **spectrogram** shows 
 
 ### Application 1 – Audio Transcription
 
-A speech recognition system can convert recorded interviews, lectures, and meetings into searchable text. Whisper provides an example of a pretrained ASR model designed to transcribe speech. Transcriptions still require review because recognition errors may occur.
+A speech recognition system can convert recorded interviews, lectures, and meetings into searchable text. Whisper provides an example of a pretrained ASR model designed to transcribe speech. Transcriptions still require review because recognition errors may occur. [Whisper research paper](#resource-1--whisper-research-paper).
 
 ### Application 2 – Environmental Sound Detection
 
-Sound classifiers can identify events such as a siren, a barking dog, or laughter in a recording. TensorFlow demonstrates how pretrained YAMNet predicts audio event classes and how its embeddings can be reused in another classification task. These examples show potential applications, not results from our own experiment.
+Sound classifiers can identify events such as a siren, a barking dog, or laughter in a recording. TensorFlow demonstrates how pretrained YAMNet predicts audio event classes and how its embeddings can be reused in another classification task. These examples show potential applications, not results from our own experiment. [YAMNet tutorial](#resource-2--yamnet-tutorial) and [transfer learning example](#resource-5--transfer-learning-example).
 
 ## 5. Curated Learning Resources
 
@@ -62,7 +66,7 @@ Sound classifiers can identify events such as a siren, a barking dog, or laughte
 - **Title:** Robust Speech Recognition via Large-Scale Weak Supervision
 - **Author / Organization:** Alec Radford et al., OpenAI
 - **Type and Year:** Research paper, 2023 (original preprint 2022)
-- **DOI / URL:** https://arxiv.org/abs/2212.04356
+- **DOI / URL:** <https://arxiv.org/abs/2212.04356>
 - **Supported Concept:** Automatic speech recognition and pretrained speech models.
 - **Learning Value:** Explains the research behind Whisper and how large-scale training supports speech recognition.
 
@@ -71,7 +75,7 @@ Sound classifiers can identify events such as a siren, a barking dog, or laughte
 - **Title:** Sound classification with YAMNet
 - **Author / Organization:** TensorFlow
 - **Type and Year:** Official technical tutorial, online documentation
-- **DOI / URL:** https://www.tensorflow.org/hub/tutorials/yamnet
+- **DOI / URL:** <https://www.tensorflow.org/hub/tutorials/yamnet>
 - **Supported Concept:** Audio-event classification with a pretrained model.
 - **Learning Value:** Demonstrates sound-label predictions and the model's 521 sound classes.
 
@@ -80,7 +84,7 @@ Sound classifiers can identify events such as a siren, a barking dog, or laughte
 - **Title:** Speaker Verification with ECAPA-TDNN embeddings on Voxceleb
 - **Author / Organization:** SpeechBrain
 - **Type and Year:** Official model documentation, online resource
-- **DOI / URL:** https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb
+- **DOI / URL:** <https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb>
 - **Supported Concept:** Speaker embeddings and speaker verification.
 - **Learning Value:** Shows a practical pretrained model for comparing speaker identities.
 
@@ -89,7 +93,7 @@ Sound classifiers can identify events such as a siren, a barking dog, or laughte
 - **Title:** Frequency and time-frequency analysis
 - **Author / Organization:** librosa documentation contributors
 - **Type and Year:** Official software documentation, online tutorial
-- **DOI / URL:** https://librosa.org/doc/main/auto_tutorials/01-intro/02-frequency.html
+- **DOI / URL:** <https://librosa.org/doc/main/auto_tutorials/01-intro/02-frequency.html>
 - **Supported Concept:** Fourier transforms, STFT and spectrograms.
 - **Learning Value:** Explains how frequency representations complement time-domain waveforms.
 
@@ -98,14 +102,14 @@ Sound classifiers can identify events such as a siren, a barking dog, or laughte
 - **Title:** Transfer learning with YAMNet for environmental sound classification
 - **Author / Organization:** TensorFlow
 - **Type and Year:** Official technical tutorial, online documentation
-- **DOI / URL:** https://www.tensorflow.org/tutorials/audio/transfer_learning_audio
+- **DOI / URL:** <https://www.tensorflow.org/tutorials/audio/transfer_learning_audio>
 - **Supported Concept:** Reusing pretrained audio embeddings for another task.
 - **Learning Value:** Provides a documented practical case of transfer learning with YAMNet.
 
 ## 6. Related Learning Modules
 
-- **[Section 1 – Fundamentals of Multimedia AI](section-1.md):** Training, inference and pretrained models are introduced there; these concepts explain how audio models such as Whisper and YAMNet are developed and used.
-- **[Section 6 – Applications, Evaluation, and Limitations](section-6.md):** Audio tasks need different evaluation measures, and real-world recordings introduce challenges such as noise and changes in speakers or recording environments.
+- **[Section 1 – Fundamentals of Multimedia AI](section-1.html):** Training, inference and pretrained models are introduced there; these concepts explain how audio models such as Whisper and YAMNet are developed and used.
+- **[Section 6 – Applications, Evaluation, and Limitations](section-6.html):** Audio tasks need different evaluation measures, and real-world recordings introduce challenges such as noise and changes in speakers or recording environments.
 
 ## 7. Learning Reflection
 
@@ -114,9 +118,3 @@ Through this section, I learned that audio AI includes several different tasks. 
 ## 8. AI and Source Use
 
 ChatGPT was used to help explain technical concepts, organize the content, draft English text, and suggest the diagram layout.
-
----
-
-[← Previous: Section 3](section-3.md) |
-[← Back to Homepage](https://cindywang313.github.io/multimedia-ai-learning-hub/) |
-[Next: Section 5 →](section-5.md)
