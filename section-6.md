@@ -49,11 +49,7 @@
 
 The following workflow illustrates the main stages of a multimedia AI system, from input data to evaluation and improvement.
 
-<p style="text-align: center;">
-  <img src="原本的實際圖片檔名"
-       alt="Multimedia AI Evaluation Workflow"
-       style="width: 400px !important; max-width: 100%; height: auto;">
-</p>
+mermaid-diagram-2026-12-16-084838.png
 ## 3. Technical Comparison
 
 ### Task-Specific Evaluation Metrics Comparison
