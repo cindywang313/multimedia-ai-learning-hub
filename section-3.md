@@ -164,5 +164,5 @@ ChatGPT was used to assist with page organization, technical explanations, resou
 ---
 
 [← Previous: Section 2](section-2.md) |
-[Back to Homepage](README.md) |
+[← Back to Homepage](https://cindywang313.github.io/multimedia-ai-learning-hub/) |
 [Next: Section 4 →](section-4.md)
