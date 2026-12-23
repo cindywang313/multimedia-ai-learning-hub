@@ -142,5 +142,5 @@ Through this project, I learned how generative AI creates images and videos base
 ---
 
 [← Previous: Section 4](section-4.md) |
-[Back to Homepage](README.md) |
+[← Back to Homepage](https://cindywang313.github.io/multimedia-ai-learning-hub/) |
 [Next: Section 6 →](section-6.md)
