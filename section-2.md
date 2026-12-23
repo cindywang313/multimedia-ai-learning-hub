@@ -1,3 +1,8 @@
+---
+layout: default
+title: "Section 2 – Image Classification and Object Detection"
+---
+
 # Section 2 – Image Classification and Object Detection
 **Author:** 邱宥臻
 
@@ -147,11 +152,11 @@ YOLO uses bounding boxes to show the locations of objects. By combining object d
 
 ## 6. Related Learning Modules
 
-### [Section 1 – Fundamentals of Multimedia AI](section-1.md)
+### [Section 1 – Fundamentals of Multimedia AI](section-1.html)
 
 Image classification and object detection use machine learning and deep learning. Section 1 explains the basic concepts of AI, model training, and datasets.
 
-### [Section 3 – Image Segmentation and Visual Understanding](section-3.md)
+### [Section 3 – Image Segmentation and Visual Understanding](section-3.html)
 
 Object detection uses bounding boxes to locate objects. Image segmentation provides more detailed information by identifying pixels that belong to objects or classes.
 
@@ -177,10 +182,3 @@ ChatGPT was used to help explain technical concepts, organize the content, find 
 The technical illustration was prepared using Goodnotes with AI assistance.
 
 Academic papers and official documentation are used as technical references. AI-generated content is not used as an authoritative source.
-
----
-
-[← Previous: Section 1](section-1.md) |
-[← Back to Homepage](https://cindywang313.github.io/multimedia-ai-learning-hub/) |
-[Next: Section 3 →](section-3.md)
-
