@@ -118,5 +118,5 @@ ChatGPT was used to help explain technical concepts, organize the content, draft
 ---
 
 [← Previous: Section 3](section-3.md) |
-[Back to Homepage](README.md) |
+[← Back to Homepage](https://cindywang313.github.io/multimedia-ai-learning-hub/) |
 [Next: Section 5 →](section-5.md)
