@@ -194,5 +194,5 @@ The technical references are academic publications and official documentation ra
 
 ---
 
-[← Back to Homepage](README.md) ·
+[← Back to Homepage](https://cindywang313.github.io/multimedia-ai-learning-hub/) ·
 [Next: Section 2 →](section-2.md)
